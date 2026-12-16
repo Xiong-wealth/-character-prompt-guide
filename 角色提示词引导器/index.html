@@ -326,6 +326,7 @@ body.no-backend .ws-panel{opacity:.55;position:relative}
 body.no-backend .ws-panel::after{content:'需本地服务';position:absolute;top:8px;right:12px;
   font-size:10px;color:#8a6d00;background:#fff4cc;border-radius:4px;padding:1px 6px}
 body.no-backend .ws-panel button{pointer-events:none;opacity:.6}
+body.no-backend #hdSave{opacity:.55;filter:grayscale(1);cursor:not-allowed}
 @media (max-width:520px){
   .offline-banner{font-size:11px;padding:8px 12px;gap:6px}
   .offline-banner code{font-size:10px}
@@ -1967,7 +1968,12 @@ window.stageTest=async function(){
     if (!BASE) { listHost.appendChild(el('div', 'hint', '需启动本机服务后才能读取工作区存档。')); return; }
     var items;
     try { items = await listProjects(); }
-    catch (e) { listHost.appendChild(el('div', 'hint err', errText(e))); return; }
+    catch (e) {
+      var off = false;
+      try { off = document.body.classList.contains('no-backend'); } catch (e2) { }
+      listHost.appendChild(el('div', 'hint err', off ? '在线演示版读不到存档列表：本机服务未运行。' : errText(e)));
+      return;
+    }
     if (!items.length) { listHost.appendChild(el('div', 'hint', '当前工作区还没有存档。')); return; }
     items.slice(0, 12).forEach(function (p) {
       var row = el('div', 'ws-row', '');
@@ -2016,6 +2022,7 @@ window.stageTest=async function(){
     if (!tools) return;
     var save = el('button', 'btn sm pri', '保存到工作区');
     save.type = 'button';
+    save.id = 'hdSave';
     save.addEventListener('click', function () {
       save.disabled = true;
       notice('正在保存到工作区…');
@@ -2029,7 +2036,10 @@ window.stageTest=async function(){
     var panel = el('div', 'ws-panel', '');
     panel.hidden = true;
     panel.appendChild(el('div', 'card-h', '工作区存档'));
-    var state = el('div', 'hint', BASE ? '本机服务已连接，可保存与恢复。' : '未连接本机服务：' + START_CMD);
+    var offlineNow = false;
+    try { offlineNow = document.body.classList.contains('no-backend'); } catch (e) { }
+    var state = el('div', 'hint', (BASE && !offlineNow) ? '本机服务已连接，可保存与恢复。' : '未连接本机服务：' + START_CMD);
+    if (offlineNow) state.className = 'hint err';
     state.id = 'wsState';
     panel.appendChild(state);
     listHost = el('div', 'ws-list', '');
@@ -2044,6 +2054,10 @@ window.stageTest=async function(){
     if (right) right.insertBefore(panel, right.firstChild);
     else layout.appendChild(panel);
     tools.insertBefore(toggle, tools.firstChild);
+    /* 探测已判为离线时（在线演示版），页头保存入口从一开始就置灰 */
+    if (offlineNow && typeof window.__dimBackendEntries === 'function') {
+      try { window.__dimBackendEntries(); } catch (e) { }
+    }
   }
 
   if (typeof document !== 'undefined') {
@@ -2196,15 +2210,36 @@ window.stageTest=async function(){
     bar.appendChild(txt);
     var x = el('button', 'btn sm ghost', '知道了');
     x.type = 'button';
+    /* 只收起横幅：置灰状态反映的是真实能力缺失，不随横幅一起解除 */
     x.addEventListener('click', function () {
-      try { document.body.classList.remove('no-backend'); } catch (e) { }
       if (bar.parentNode) bar.parentNode.removeChild(bar);
     });
     bar.appendChild(x);
     try { document.body.insertBefore(bar, document.body.firstChild); } catch (e) { return; }
     /* 置灰依赖后端的入口（存档面板等），避免点了才报错 */
     try { document.body.classList.add('no-backend'); } catch (e) { }
+    dimBackendEntries();
   }
+
+  /* 把依赖本机服务的入口标记为不可用：页头「保存到工作区」禁用，
+     存档面板顶部改成本机服务启动引导，不再显示「已连接」。 */
+  function dimBackendEntries() {
+    try {
+      var s = document.getElementById('hdSave');
+      if (s) {
+        s.disabled = true;
+        s.classList.add('needs-local');
+        s.textContent = '保存到工作区 · 需本地服务';
+        s.title = '需本地服务：' + START_CMD;
+      }
+      var ws = document.getElementById('wsState');
+      if (ws) {
+        ws.textContent = '在线演示版：项目存档需在本机运行 ' + START_CMD + ' 后从 ' + SERVE_URL + ' 打开。';
+        ws.className = 'hint err';
+      }
+    } catch (e) { }
+  }
+  if (typeof window !== 'undefined') window.__dimBackendEntries = dimBackendEntries;
 
   /* ---------------- 任务提交与轮询 ---------------- */
   function splitMessages(messages) {

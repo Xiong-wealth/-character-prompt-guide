@@ -73,6 +73,7 @@ body.no-backend .ws-panel{opacity:.55;position:relative}
 body.no-backend .ws-panel::after{content:'需本地服务';position:absolute;top:8px;right:12px;
   font-size:10px;color:#8a6d00;background:#fff4cc;border-radius:4px;padding:1px 6px}
 body.no-backend .ws-panel button{pointer-events:none;opacity:.6}
+body.no-backend #hdSave{opacity:.55;filter:grayscale(1);cursor:not-allowed}
 @media (max-width:520px){
   .offline-banner{font-size:11px;padding:8px 12px;gap:6px}
   .offline-banner code{font-size:10px}

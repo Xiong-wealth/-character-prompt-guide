@@ -112,7 +112,12 @@
     if (!BASE) { listHost.appendChild(el('div', 'hint', '需启动本机服务后才能读取工作区存档。')); return; }
     var items;
     try { items = await listProjects(); }
-    catch (e) { listHost.appendChild(el('div', 'hint err', errText(e))); return; }
+    catch (e) {
+      var off = false;
+      try { off = document.body.classList.contains('no-backend'); } catch (e2) { }
+      listHost.appendChild(el('div', 'hint err', off ? '在线演示版读不到存档列表：本机服务未运行。' : errText(e)));
+      return;
+    }
     if (!items.length) { listHost.appendChild(el('div', 'hint', '当前工作区还没有存档。')); return; }
     items.slice(0, 12).forEach(function (p) {
       var row = el('div', 'ws-row', '');
@@ -161,6 +166,7 @@
     if (!tools) return;
     var save = el('button', 'btn sm pri', '保存到工作区');
     save.type = 'button';
+    save.id = 'hdSave';
     save.addEventListener('click', function () {
       save.disabled = true;
       notice('正在保存到工作区…');
@@ -174,7 +180,10 @@
     var panel = el('div', 'ws-panel', '');
     panel.hidden = true;
     panel.appendChild(el('div', 'card-h', '工作区存档'));
-    var state = el('div', 'hint', BASE ? '本机服务已连接，可保存与恢复。' : '未连接本机服务：' + START_CMD);
+    var offlineNow = false;
+    try { offlineNow = document.body.classList.contains('no-backend'); } catch (e) { }
+    var state = el('div', 'hint', (BASE && !offlineNow) ? '本机服务已连接，可保存与恢复。' : '未连接本机服务：' + START_CMD);
+    if (offlineNow) state.className = 'hint err';
     state.id = 'wsState';
     panel.appendChild(state);
     listHost = el('div', 'ws-list', '');
@@ -189,6 +198,10 @@
     if (right) right.insertBefore(panel, right.firstChild);
     else layout.appendChild(panel);
     tools.insertBefore(toggle, tools.firstChild);
+    /* 探测已判为离线时（在线演示版），页头保存入口从一开始就置灰 */
+    if (offlineNow && typeof window.__dimBackendEntries === 'function') {
+      try { window.__dimBackendEntries(); } catch (e) { }
+    }
   }
 
   if (typeof document !== 'undefined') {

@@ -136,15 +136,36 @@
     bar.appendChild(txt);
     var x = el('button', 'btn sm ghost', '知道了');
     x.type = 'button';
+    /* 只收起横幅：置灰状态反映的是真实能力缺失，不随横幅一起解除 */
     x.addEventListener('click', function () {
-      try { document.body.classList.remove('no-backend'); } catch (e) { }
       if (bar.parentNode) bar.parentNode.removeChild(bar);
     });
     bar.appendChild(x);
     try { document.body.insertBefore(bar, document.body.firstChild); } catch (e) { return; }
     /* 置灰依赖后端的入口（存档面板等），避免点了才报错 */
     try { document.body.classList.add('no-backend'); } catch (e) { }
+    dimBackendEntries();
   }
+
+  /* 把依赖本机服务的入口标记为不可用：页头「保存到工作区」禁用，
+     存档面板顶部改成本机服务启动引导，不再显示「已连接」。 */
+  function dimBackendEntries() {
+    try {
+      var s = document.getElementById('hdSave');
+      if (s) {
+        s.disabled = true;
+        s.classList.add('needs-local');
+        s.textContent = '保存到工作区 · 需本地服务';
+        s.title = '需本地服务：' + START_CMD;
+      }
+      var ws = document.getElementById('wsState');
+      if (ws) {
+        ws.textContent = '在线演示版：项目存档需在本机运行 ' + START_CMD + ' 后从 ' + SERVE_URL + ' 打开。';
+        ws.className = 'hint err';
+      }
+    } catch (e) { }
+  }
+  if (typeof window !== 'undefined') window.__dimBackendEntries = dimBackendEntries;
 
   /* ---------------- 任务提交与轮询 ---------------- */
   function splitMessages(messages) {
