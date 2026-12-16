@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:long-video-phases",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T005",
+  "slug": "long-video-phases",
+  "title": {
+    "zh": "长视频阶段模块模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "timeline",
+  "mode": "local-template",
+  "prompt": "【阶段一】\r\n开始时：<初始状态>。\r\n主要事件：<一个主要动作或事件>。\r\n结束时：<可观察状态>。\r\n\r\n【阶段二】\r\n承接上一阶段：<必须保持的状态>。\r\n主要事件：<一个主要动作或事件>。\r\n结束时：<可观察状态>。\r\n\r\n【阶段三】\r\n主要事件：<收束事件>。\r\n结束时：<最终画面状态>。\r\n",
+  "prompt_chars": 152,
+  "prompt_sha256": "a9b8801cefa4f76ccefd9a69e551d187838398d6529697ee9a48da6b251312b8",
+  "hash": "4a01ee0219034b3dd6b8337d9f64901b68ad663638a1c8e9429b0dfd1b894f79",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 446,
+    "line_start": 434,
+    "prompt_sha256": "a9b8801cefa4f76ccefd9a69e551d187838398d6529697ee9a48da6b251312b8",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "module",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    434,
+    446
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "minimax-h3:luxury-perfume-commercial",
+  "model": "minimax-h3",
+  "record_kind": "case",
+  "code": "C081",
+  "slug": "luxury-perfume-commercial",
+  "title": {
+    "en": "Luxury perfume commercial",
+    "zh": "奢华香水商业片"
+  },
+  "description": {
+    "en": "A five-scene fragrance commercial covering reveal, macro detail, transformation, transition, and hero shot.",
+    "zh": "由揭晓、微距、变形、环境转场和最终英雄镜头组成的五场香水广告。"
+  },
+  "category": "product-commercial",
+  "mode": "text-to-video",
+  "prompt": "Scene 1 (0–3s) – Luxury Reveal\nA luxury perfume bottle slowly emerges from darkness, standing on a glossy black pedestal. Soft golden light beams gradually reveal the crystal-clear glass, while subtle volumetric fog creates depth. Extreme macro shot, cinematic lighting, ultra-realistic reflections, premium luxury commercial aesthetic.\n\nScene 2 (3–6s) – Precision Details\nExtreme close-up of the perfume bottle as rich golden fragrance liquid gently swirls inside. The camera performs a smooth cinematic orbit, capturing intricate glass textures, flawless craftsmanship, and sparkling highlights. Ultra-detailed, photorealistic, premium commercial quality.\n\nScene 3 (6–9s) – AI Transformation\nThe perfume bottle seamlessly dissolves into glowing golden particles before instantly reforming into a futuristic luxury edition, maintaining perfect proportions and visual consistency. Dynamic orbit camera, seamless transformation, cinematic lighting, premium visual effects.\n\nScene 4 (9–12s) – Environment Transition\nWithout a single cut, the background transforms from a luxurious black studio into a futuristic neon metropolis. The perfume bottle remains perfectly consistent while the camera performs a dramatic dolly-in. Hyper-realistic, cinematic, high-end advertising style.\n\nScene 5 (12–15s) – Hero Finale\nSlow-motion hero shot of the luxury perfume bottle elegantly rotating as glowing golden particles float around it. Premium black background, flawless reflections, cinematic logo reveal, luxury commercial ending, 8K photorealistic, blockbuster advertising quality.",
+  "prompt_chars": 1573,
+  "prompt_sha256": "e4ccb8dadae471157f41498a1a493ed277790ba76b5d6c6d89689acbddbf7440",
+  "hash": "d4f83309dd3106835c807b8282f0a42d75b79b398df1797983a9fe2f128d736b",
+  "provenance": {
+    "catalog_captured_on": "2026-11-05",
+    "catalog_url": "https://liyichao0215-pixel.github.io/minimax-h3-prompts/data/catalog.json",
+    "commit_status": "catalog-declared-not-independently-verified",
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": true,
+      "independently_reproduced": false,
+      "note": "来源标签是原库声明，不是本工具的独立验证；结果视频、封面、素材标签均不等于原始输入。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "fetched_at": "2026-11-12T11:44:07+00:00",
+    "record_locator": {
+      "array": "items",
+      "code": "C081",
+      "slug": "luxury-perfume-commercial"
+    },
+    "snapshot_sha256": "91d30d25de9cac157f2d4dba533e75ad68efe25c66101b1380a25d87b822c0e4",
+    "source_commit": "6041e8c7f541b925e45911084ff41e28e2bf9b5a",
+    "source_updated_at": "2026-10-07",
+    "type": "public-catalog"
+  },
+  "source_url": "https://x.com/CaliraVal/status/2083059583308751079",
+  "detail_url": "https://liyichao0215-pixel.github.io/minimax-h3-prompts/?lang=zh#C081",
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

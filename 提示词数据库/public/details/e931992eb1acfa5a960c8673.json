@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:observable-emotion",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T017",
+  "slug": "observable-emotion",
+  "title": {
+    "zh": "情绪可观察表现模块模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "emotion",
+  "mode": "local-template",
+  "prompt": "整体情绪从<起始情绪>转为<结束情绪>。\r\n发生<触发事件>后，<主体>先出现<即时可观察反应>。\r\n随后，<眼神、眉头、嘴角、呼吸、视线或手部动作>逐渐发生<变化>。\r\n最终，<主体>以<外在表现>表达<目标情绪>。\r\n",
+  "prompt_chars": 111,
+  "prompt_sha256": "d92e20d56e14888df5098af36564e4311cbe1ee3e44961a07c8fc8e1c433420f",
+  "hash": "42ee9a62d944229916af1946991063906f3cd92ba0a3e7d4e5b222a8892e31f5",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 763,
+    "line_start": 760,
+    "prompt_sha256": "d92e20d56e14888df5098af36564e4311cbe1ee3e44961a07c8fc8e1c433420f",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "module",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    760,
+    763
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

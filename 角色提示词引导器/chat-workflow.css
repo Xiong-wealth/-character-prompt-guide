@@ -1,0 +1,65 @@
+body.workflow-on #chatWorkflowRoot { display:none; }
+body.workflow-on.chat-page-on #chatWorkflowRoot { display:block; }
+body.workflow-on.chat-page-on #workflowRoot { display:none; }
+body.workflow-on.chat-page-on > header,
+body.workflow-on.chat-page-on > main,
+body.workflow-on.chat-page-on > footer,
+body.workflow-on.chat-page-on > section:not(#chatWorkflowRoot),
+body.workflow-on.chat-page-on #app,
+body.workflow-on.chat-page-on #stage,
+body.workflow-on.chat-page-on #sApi,
+body.workflow-on.chat-page-on #sDrawerBar,
+body.workflow-on.chat-page-on #eac-panel { display:none!important; }
+body.workflow-on #chatWorkflowLauncher { display:none; }
+#chatWorkflowRoot .cw-pagenav { display:flex; align-items:center; gap:12px; margin:0 0 14px; }
+#chatWorkflowRoot .cw-back { display:inline-flex; align-items:center; padding:7px 13px; border:1px solid #cbd8ef; border-radius:8px; background:#fff; color:#2f4a86; font-size:12px; text-decoration:none; }
+#chatWorkflowRoot .cw-back:hover { background:#f2f6ff; }
+#chatWorkflowRoot .cw-page-hint { color:#7b88a0; font-size:12px; }
+#chatWorkflowRoot .cw-guide { margin:0 0 16px; padding:16px 20px; background:#f4f7ff; border:1px solid #dfe7fa; border-radius:12px; color:#3b4b68; font-size:13px; line-height:1.8; }
+#chatWorkflowRoot .cw-guide h2 { margin:0 0 8px; font-size:14px; color:#2b3f6b; }
+#chatWorkflowRoot .cw-guide ol { margin:8px 0 0; padding-left:20px; }
+#chatWorkflowRoot .cw-guide li { margin:3px 0; }
+#chatWorkflowRoot .cw-guide strong { color:#a8534c; font-weight:500; }
+#chatWorkflowRoot .cw-import { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 16px; padding:14px 18px; background:#fff; border:1px solid #e4e9f1; border-radius:12px; }
+#chatWorkflowRoot .cw-import-label { font-size:13px; color:#3b4b68; }
+#chatWorkflowRoot .cw-import input[type=file] { max-width:290px; font-size:12px; }
+#chatWorkflowRoot .cw-import-note { width:100%; font-size:11px; color:#8793a6; }
+#chatWorkflowLauncher { display:none; }
+#chatWorkflowLauncher:focus-visible,#chatWorkflowRoot :focus-visible { outline:3px solid #9bafea; outline-offset:3px; }
+#chatWorkflowRoot { max-width:1120px; margin:30px auto 100px; padding:0 24px; color:#253249; font:14px/1.7 system-ui,"Microsoft YaHei",sans-serif; scroll-margin-top:90px; }
+#chatWorkflowRoot * { box-sizing:border-box; }
+#chatWorkflowRoot [hidden] { display:none!important; }
+#chatWorkflowRoot h1 { margin:3px 0; color:#253249; font-size:26px; }
+#chatWorkflowRoot h2 { margin:0 0 12px; color:#35445f; font-size:15px; }
+#chatWorkflowRoot p { margin:8px 0; }
+#chatWorkflowRoot .cw-header { position:static; background:transparent; border:0; padding:0 2px 14px; }
+#chatWorkflowRoot .cw-kicker { color:#8190ad; font-size:10px; font-weight:700; letter-spacing:.12em; }
+#chatWorkflowRoot .cw-card { margin:0 0 16px; padding:20px 22px; background:#fff; border:1px solid #e4e9f1; border-radius:12px; }
+#chatWorkflowRoot .cw-muted,#chatWorkflowRoot .cw-control-help,#chatWorkflowRoot .cw-footnote { color:#6c7b92; font-size:12px; }
+#chatWorkflowRoot .cw-controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 16px; }
+#chatWorkflowRoot .cw-controls p { grid-column:1 / -1; margin:0; }
+#chatWorkflowRoot .cw-field span { display:block; margin-bottom:6px; font-size:12px; color:#687893; }
+#chatWorkflowRoot select,#chatWorkflowRoot textarea { display:block; width:100%; padding:10px 12px; border:1px solid #dce4ef; border-radius:8px; background:#fbfcff; color:#35445f; font:inherit; }
+#chatWorkflowRoot .cw-route-status,#chatWorkflowRoot .cw-database-note { font-size:12px; color:#785c2f; background:#fff8ec; padding:9px 12px; border-radius:7px; }
+#chatWorkflowRoot .cw-source-list { list-style:none; padding:0; margin:12px 0; }
+#chatWorkflowRoot .cw-source-item { border-top:1px solid #edf0f6; padding:7px 0; }
+#chatWorkflowRoot summary { cursor:pointer; color:#506794; overflow-wrap:anywhere; font-size:12px; }
+#chatWorkflowRoot pre { max-height:260px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; background:#f7f9fd; border-radius:6px; padding:12px; font:12px/1.7 Consolas,"Microsoft YaHei",monospace; }
+#chatWorkflowRoot .cw-messages { max-height:520px; overflow:auto; display:grid; gap:10px; margin:12px 0 16px; }
+#chatWorkflowRoot .cw-message { padding:12px 14px; border:1px solid #e8edf5; border-radius:9px; background:#fbfcff; }
+#chatWorkflowRoot .cw-message.user { background:#f0f4ff; border-color:#dfe6fa; }
+#chatWorkflowRoot .cw-message-role { color:#6c7e9d; font-size:11px; font-weight:700; margin-bottom:5px; }
+#chatWorkflowRoot .cw-message-text { white-space:pre-wrap; overflow-wrap:anywhere; }
+#chatWorkflowRoot .cw-empty { color:#8793a6; font-size:12px; }
+#chatWorkflowRoot .cw-composer { min-height:115px; resize:vertical; }
+#chatWorkflowRoot .cw-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; }
+#chatWorkflowRoot .cw-draft-status { color:#8290a4; font-size:11px; margin-right:auto; }
+#chatWorkflowRoot .cw-btn { padding:8px 13px; border:1px solid #dce3ee; border-radius:8px; background:#fff; color:#52617a; font:inherit; font-size:12px; cursor:pointer; }
+#chatWorkflowRoot .cw-btn.cw-primary { color:#fff; background:#385ac6; border-color:#385ac6; }
+#chatWorkflowRoot .cw-btn:disabled { opacity:.45; cursor:not-allowed; }
+#chatWorkflowRoot .cw-notice { margin:0 0 16px; padding:11px 14px; color:#526c9d; background:#f1f5ff; border:1px solid #dce5f8; border-radius:8px; white-space:pre-wrap; overflow-wrap:anywhere; }
+#chatWorkflowRoot .cw-notice.is-error,#chatWorkflowRoot .cw-error { color:#a8534c; background:#fff5f3; border-color:#efd3d0; }
+#chatWorkflowRoot .cw-busy { display:flex; align-items:center; gap:10px; margin:0 0 16px; padding:11px 14px; color:#25417e; background:#eef3ff; border:1px solid #b9cdf7; border-radius:8px; font-size:13px; }
+#chatWorkflowRoot .cw-spinner { width:16px; height:16px; flex:none; border:2px solid #b9cdf7; border-top-color:#385ac6; border-radius:50%; animation:cw-spin .8s linear infinite; }
+@keyframes cw-spin { to { transform:rotate(360deg); } }
+@media(max-width:700px) { #chatWorkflowRoot { padding:0 13px; } #chatWorkflowRoot .cw-card { padding:17px; } #chatWorkflowRoot .cw-controls { grid-template-columns:1fr; } #chatWorkflowLauncher { bottom:12px; right:12px; } }

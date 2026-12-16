@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:grid-storyboard",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T014",
+  "slug": "grid-storyboard",
+  "title": {
+    "zh": "宫格分镜与故事板模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "storyboard",
+  "mode": "local-template",
+  "prompt": "@图片1提供<N格宫格分镜>的镜头顺序和大致构图，按照<从左到右、从上到下>的顺序读取；不采用图中的<线稿画风、文字标注或占位人物>。\r\n@图片2定义<主体A>的<外貌与服装>。\r\n@图片3定义<关键道具或场景>的<结构、材质或光线>。\r\n\r\n镜头1：<景别、主体动作、场景状态>。\r\n镜头2：<景别、主体动作、运镜或切换方式>。\r\n……\r\n镜头N：<结束动作和结束画面状态>。\r\n\r\n最终画面采用<视觉风格>，声音包括<对白、环境声、动作音效或音乐>。\r\n",
+  "prompt_chars": 229,
+  "prompt_sha256": "e8861e6ab872e241a66da64a1626563dcd92a470690528015804af3455a8e07e",
+  "hash": "e2300bf62655dfe53a5816e15c32c9abe7160b77478c1e3a44fd1f351868de9d",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 710,
+    "line_start": 701,
+    "prompt_sha256": "e8861e6ab872e241a66da64a1626563dcd92a470690528015804af3455a8e07e",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    701,
+    710
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

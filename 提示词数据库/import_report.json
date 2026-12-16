@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-11-13T08:30:52+00:00",
+  "seedance": {
+    "accepted": 27,
+    "examples": 9,
+    "templates": 18,
+    "source_id": "source:989bc12042b1a357bb8fefd7560f2e4e0b05d4ff249c809ac25cc77eacc93b9b",
+    "sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+  },
+  "minimax": {
+    "status": "offline-not-refreshed-existing-cache-preserved"
+  },
+  "seedance_catalog": {
+    "status": "offline-not-refreshed-existing-cache-preserved"
+  },
+  "public_export": {
+    "catalog_path": "提示词数据库\\public\\catalog.json",
+    "total_active_library_records": 907,
+    "public_records": 31,
+    "public_by_model": {
+      "minimax-h3": 2,
+      "seedance-2.5": 29
+    },
+    "library_by_model_kind": [
+      {
+        "model": "minimax-h3",
+        "record_kind": "case",
+        "count": 550
+      },
+      {
+        "model": "seedance-2.5",
+        "record_kind": "case",
+        "count": 330
+      },
+      {
+        "model": "seedance-2.5",
+        "record_kind": "example",
+        "count": 9
+      },
+      {
+        "model": "seedance-2.5",
+        "record_kind": "template",
+        "count": 18
+      }
+    ],
+    "public_by_kind": {
+      "case": 4,
+      "example": 9,
+      "template": 18
+    }
+  },
+  "finished_at": "2026-11-13T08:30:53+00:00"
+}

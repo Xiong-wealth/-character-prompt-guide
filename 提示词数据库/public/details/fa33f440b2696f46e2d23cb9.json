@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:humidifier-process",
+  "model": "seedance-2.5",
+  "record_kind": "example",
+  "code": "SD25-E008",
+  "slug": "humidifier-process",
+  "title": {
+    "zh": "产品流程：桌面加湿器"
+  },
+  "description": {
+    "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+  },
+  "category": "product-process",
+  "mode": "local-example",
+  "prompt": "阶段一：开始时桌面加湿器关闭，水箱为空且上盖放在机身右侧；操作员取下水箱并注入清水；结束时水位低于最高刻度线。\r\n阶段二：操作员把水箱装回机身并合上上盖，按下一次电源键；结束时操作员的手离开按键，加湿器保持固定位置。\r\n阶段三：出雾口连续喷出细密白雾，雾气垂直上升且桌面没有积水；结束时机身、水箱和上盖外观完整。\r\n",
+  "prompt_chars": 158,
+  "prompt_sha256": "4cd6dbf16ca8471506e6ea641af805c80efca0e81565a7c3cf5c9d71ca1bc239",
+  "hash": "8df1d713e3bd05170bf3e5573f731adea788b178840a5d5c8c05d452ce403964",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 827,
+    "line_start": 825,
+    "prompt_sha256": "4cd6dbf16ca8471506e6ea641af805c80efca0e81565a7c3cf5c9d71ca1bc239",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": null,
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    825,
+    827
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

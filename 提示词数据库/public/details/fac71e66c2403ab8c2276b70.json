@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:coarse-blockout",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T015",
+  "slug": "coarse-blockout",
+  "title": {
+    "zh": "粗粒度白模模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "blockout",
+  "mode": "local-template",
+  "prompt": "@视频1是粗粒度白模参考，仅提供<动作路径、主体站位、机位、运镜、切镜、光影变化、声音节奏或空间关系>，不采用其中的白模外观、材质和场景。\r\n@视频1中的<白模主体A>对应<主体A>。\r\n@视频1中的<白模主体B或几何道具>对应<主体B或关键道具>。\r\n@图片1定义<主体A>的<外貌、服装或结构>。\r\n@图片2定义<主体B、关键道具或场景>的<指定属性>。\r\n\r\n<主体>在<场景>中完成<主要动作或事件>。\r\n保持@视频1中的<动作路径、站位、运镜、切镜、光影或声音节奏>。\r\n最终画面采用<人物、场景、材质和视觉风格>，声音包括<对白、环境声或动作音效>。\r\n",
+  "prompt_chars": 283,
+  "prompt_sha256": "5acb6ad6975ce9d94e8dabda4cc1560b506b21488a9a3ce1e5d219897b7134f6",
+  "hash": "478fd25dbb1c660426b40f20d26419ff24a5e0616a25574ad358c2496f3d7065",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 733,
+    "line_start": 725,
+    "prompt_sha256": "5acb6ad6975ce9d94e8dabda4cc1560b506b21488a9a3ce1e5d219897b7134f6",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    725,
+    733
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

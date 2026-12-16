@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:product-process",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T018",
+  "slug": "product-process",
+  "title": {
+    "zh": "产品实体流程模块模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "product-process",
+  "mode": "local-template",
+  "prompt": "阶段一：开始时<产品与部件的初始状态>；<操作员完成一个具体操作>；结束时<可直接看到的状态>。\r\n阶段二：承接上一阶段的<状态>；<产品执行一个功能>；结束时<可直接看到的结果>。\r\n阶段三：<操作员完成收束操作>；结束时<产品、部件和成品的最终状态>。\r\n",
+  "prompt_chars": 130,
+  "prompt_sha256": "90f511e83bb6ae2c6f5629fecab103a587bada33ec21465f3ced5a0d4c94b5b4",
+  "hash": "d6376a6615a4e26dcd1a5612bb8ccb339c1eadbaa1ce0cf52a2a8d61512b4974",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 819,
+    "line_start": 817,
+    "prompt_sha256": "90f511e83bb6ae2c6f5629fecab103a587bada33ec21465f3ced5a0d4c94b5b4",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "module",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    817,
+    819
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

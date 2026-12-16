@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 本地运行数据（保留目录占位）
+项目存档/*
+!项目存档/.gitkeep
+任务结果/*
+!任务结果/.gitkeep
+
+# 本地密钥（构建时覆盖初始值，绝不入库）
+api-key.local.txt
+*.local.txt
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 如不想让提示词库二进制进入仓库，取消下一行注释
+# 提示词数据库/prompts.sqlite3

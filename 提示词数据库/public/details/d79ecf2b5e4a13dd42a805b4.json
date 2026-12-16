@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:first-last-frames",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T012",
+  "slug": "first-last-frames",
+  "title": {
+    "zh": "首尾帧加其他参考模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "keyframes",
+  "mode": "local-template",
+  "prompt": "@图片1作为首帧。\r\n该首帧定义视频开始时的构图、主体位置、姿态、道具状态、场景和镜头方向。\r\n@图片2作为尾帧。\r\n该尾帧定义视频结束时的构图、主体位置、姿态、道具状态、场景和镜头方向。\r\n@图片3用于<主体A>的<外貌、服装、结构或材质>，不改变@图片1的首帧构图和@图片2的尾帧构图。\r\n@图片4用于<主体B、道具或场景>的<指定属性>，不改变@图片1的首帧构图和@图片2的尾帧构图。\r\n\r\n<一个连续动作或事件>。\r\n画面从@图片1定义的首帧自然开始，经过连续动作后到达@图片2定义的尾帧。\r\n首尾之间保持<人物身份、道具结构与归属、场景布局和镜头方向>连续。\r\n",
+  "prompt_chars": 286,
+  "prompt_sha256": "277583e7e3e85f84903d0cbf0dd5e1cda31289c50b3597983b2dd068cdfc2b0f",
+  "hash": "94ceab26a82464527dd09e3af35692603a569b46fdf6baeed030f3de595990e7",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 659,
+    "line_start": 650,
+    "prompt_sha256": "277583e7e3e85f84903d0cbf0dd5e1cda31289c50b3597983b2dd068cdfc2b0f",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    650,
+    659
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

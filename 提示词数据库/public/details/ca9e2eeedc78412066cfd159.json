@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:wood-chair-repair",
+  "model": "seedance-2.5",
+  "record_kind": "example",
+  "code": "SD25-E002",
+  "slug": "wood-chair-repair",
+  "title": {
+    "zh": "参考素材生成：修复旧木椅"
+  },
+  "description": {
+    "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+  },
+  "category": "generation",
+  "mode": "local-example",
+  "prompt": "【生成目标】\r\n生成一段修复旧木椅的视频。木工先检查松动椅背，再涂抹木胶并固定接缝，结束时木椅恢复稳固。\r\n\r\n【参考素材职责】\r\n@图片1用于木工的五官、短发和深蓝色工作围裙，不采用图片背景。\r\n@图片2用于旧木椅的弧形椅背、深色木纹和磨损位置，不采用图中人物。\r\n@视频1用于涂胶和压紧接缝的手部动作，不采用视频中的人物身份、服装和工作台。\r\n\r\n【主体与关系】\r\n木工始终穿@图片1定义的深蓝色围裙。全程只有@图片2定义的一把旧木椅，工具始终放在木桌右侧。\r\n\r\n【事件脚本】\r\n开始时木椅位于木桌中央，椅背接缝松动。木工检查接缝后涂抹木胶，用双手把椅背压回原位并固定。结束时木工松开双手，椅背保持稳固，木椅数量和外观不变。\r\n\r\n【保持一致】\r\n保持木工身份与服装、木椅结构与数量、工具位置和工作室方向稳定。\r\n",
+  "prompt_chars": 360,
+  "prompt_sha256": "d7c31745ed2527a11dab675af2dedca72dadc791311b9ffd5d1941e48c6deafc",
+  "hash": "c8f49206de099f2af95b319fbabc2655bc70fef35b379907f440c44eead86a09",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 324,
+    "line_start": 309,
+    "prompt_sha256": "d7c31745ed2527a11dab675af2dedca72dadc791311b9ffd5d1941e48c6deafc",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": null,
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    309,
+    324
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

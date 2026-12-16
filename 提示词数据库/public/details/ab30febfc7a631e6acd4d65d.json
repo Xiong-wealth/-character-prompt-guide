@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:cake-keyframes",
+  "model": "seedance-2.5",
+  "record_kind": "example",
+  "code": "SD25-E006",
+  "slug": "cake-keyframes",
+  "title": {
+    "zh": "首尾帧：蛋糕装饰"
+  },
+  "description": {
+    "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+  },
+  "category": "keyframes",
+  "mode": "local-example",
+  "prompt": "@图片1作为首帧。\r\n该首帧定义烘焙台、裱花师位置、未装饰蛋糕、工具摆放和正面中景机位。\r\n@图片2作为尾帧。\r\n该尾帧定义完成装饰的蛋糕位于转台中央、裱花师双手离开蛋糕和相同正面中景机位。\r\n@图片3用于裱花师的五官、盘发和白色工作服，不改变@图片1的首帧构图和@图片2的尾帧构图。\r\n@图片4用于蛋糕的双层结构、白色糖霜材质和蓝莓装饰，不改变@图片1的首帧构图和@图片2的尾帧构图。\r\n\r\n画面从@图片1定义的首帧自然开始。裱花师转动蛋糕转台，在两层蛋糕边缘连续挤出均匀奶油纹路，再逐颗放上蓝莓，最后双手离开蛋糕并自然到达@图片2定义的尾帧。\r\n首尾之间保持裱花师身份与服装、蛋糕数量与双层结构、工具位置、烘焙台布局和镜头方向连续。\r\n",
+  "prompt_chars": 320,
+  "prompt_sha256": "9734469533f0da0f3d0c4ad7abea0a4b0561631d47a4ad4dd3cfe8f01c70b600",
+  "hash": "2043bcce1beed5d7088c9cec33b8a54c43e3f2f924d5e5de7ac14e7490b64dfa",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 673,
+    "line_start": 665,
+    "prompt_sha256": "9734469533f0da0f3d0c4ad7abea0a4b0561631d47a4ad4dd3cfe8f01c70b600",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": null,
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    665,
+    673
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

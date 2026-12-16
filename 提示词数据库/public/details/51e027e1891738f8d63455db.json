@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:reference-generation",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T002",
+  "slug": "reference-generation",
+  "title": {
+    "zh": "带参考素材生成模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "generation",
+  "mode": "local-template",
+  "prompt": "【生成目标】\r\n生成<视频类型或核心事件>，核心主体是<主体>，主要事件是<概要>。\r\n\r\n【参考素材职责】\r\n@图片1用于<主体>的<外貌、服装、结构或材质>。\r\n@视频1用于<动作、运镜或节奏>，不采用<容易误带的身份、服装或场景>。\r\n@音频1用于<角色或声音类型>的<音色、台词、环境声或音乐>。\r\n\r\n【未采用素材】\r\n@图片2、@视频2、@音频2未参与本任务，不用于人物、场景、道具、动作、镜头或声音。\r\n\r\n【主体与关系】\r\n<主体A>对应@图片1，始终保持<固定特征>。\r\n<主体A>与<主体B>的空间、道具或身份关系是<关系>。\r\n\r\n【事件脚本】\r\n开始时：<人物、道具和场景状态>。\r\n主要事件：<连续动作或事件>。\r\n结束时：<人物位置、道具归属或最终画面状态>。\r\n\r\n【保持一致】\r\n保持<人物身份与数量、服装、道具归属、空间方向和声音关系>稳定。\r\n",
+  "prompt_chars": 390,
+  "prompt_sha256": "ca5c9b17bb478ba33c5cc73401707cb2d212a7201057c71a3b3283d5951229f1",
+  "hash": "78fff3a60f37824c0d83caf37583c53e6b803deff0b8f7dd59e90458f786496f",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 301,
+    "line_start": 280,
+    "prompt_sha256": "ca5c9b17bb478ba33c5cc73401707cb2d212a7201057c71a3b3283d5951229f1",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    280,
+    301
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

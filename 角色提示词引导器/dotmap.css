@@ -1,0 +1,100 @@
+#viewDot {
+  --bg:#f5f7fa; --card:#ffffff; --line:#e2e7ee; --line2:#eef1f6;
+  --ink:#1c2534; --ink2:#3b4657; --muted:#758195; --faint:#9aa5b6;
+  --accent:#2f63d8; --accent-soft:#eaf0ff; --warm:#c2700d; --warm-soft:#fff4e3;
+  --ok:#0e8a52; --ok-soft:#e8f7ef; --warn:#c8382f; --warn-soft:#fdeceb;
+  --shadow:0 1px 2px rgba(20,35,60,.05),0 8px 26px rgba(20,35,60,.05);
+}
+#viewDot * {box-sizing:border-box}
+#viewDot {margin:0;background:var(--bg);color:var(--ink);font:14px/1.7 system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+#viewDot header {background:linear-gradient(120deg,#1b2b4d,#2f63d8);color:#fff;padding:20px 26px 18px}
+#viewDot header h1 {margin:0 0 6px;font-size:21px;letter-spacing:.5px}
+#viewDot header p {margin:0;color:#dce6ff;font-size:12.5px;max-width:1050px;line-height:1.75}
+#viewDot .hdr-tags {margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+#viewDot .hdr-tags span {background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:2px 10px;font-size:11.5px}
+#viewDot .layout {display:grid;grid-template-columns:370px minmax(0,1fr);gap:16px;padding:16px;align-items:start;max-width:1780px;margin:0 auto}
+#viewDot .card {background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+#viewDot .card h2 {margin:0;padding:13px 16px;font-size:14px;border-bottom:1px solid var(--line2);display:flex;align-items:center;justify-content:space-between;gap:8px}
+#viewDot .card h2 small {font-weight:400;color:var(--muted);font-size:11.5px}
+#viewDot .side {position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column}
+#viewDot .side-body {overflow:auto;padding:12px 14px 16px}
+#viewDot .toolbar {display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line2);background:#fbfcfe;border-radius:12px 12px 0 0}
+#viewDot button, #viewDot select, #viewDot input[type=text] {font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:12.5px;cursor:pointer}
+#viewDot button:hover, #viewDot select:hover {border-color:var(--accent);color:var(--accent)}
+#viewDot button.primary {background:var(--accent);border-color:var(--accent);color:#fff}
+#viewDot button.primary:hover {background:#244fb0;color:#fff}
+#viewDot button.ghost {background:#fff}
+#viewDot button:disabled {opacity:.5;cursor:not-allowed}
+#viewDot select {max-width:100%}
+#viewDot .search {width:100%;margin-bottom:10px}
+#viewDot .opt-grid {display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin-bottom:6px}
+#viewDot .opt-grid label {display:block;font-size:11.5px;color:var(--muted);margin-bottom:2px}
+#viewDot .opt-grid select {width:100%}
+#viewDot .topic-box {border:1px dashed var(--line);border-radius:8px;padding:8px;margin:8px 0 4px;background:#fcfdff}
+#viewDot .topic-box .t-hd {font-size:11.5px;color:var(--muted);margin-bottom:6px;display:flex;justify-content:space-between}
+#viewDot .topic-list {display:flex;flex-wrap:wrap;gap:5px}
+#viewDot .topic-list label {font-size:11.5px;border:1px solid var(--line);border-radius:20px;padding:2px 8px;cursor:pointer;background:#fff;user-select:none}
+#viewDot .topic-list label.on {background:var(--accent-soft);border-color:#b9cdff;color:var(--accent)}
+#viewDot .topic-list input {display:none}
+#viewDot .group {margin-top:10px;border:1px solid var(--line2);border-radius:9px;overflow:hidden}
+#viewDot .group>summary {cursor:pointer;list-style:none;padding:9px 11px;background:#f8fafd;font-size:12.5px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+#viewDot .group>summary::-webkit-details-marker {display:none}
+#viewDot .group>summary .cnt {font-weight:400;color:var(--faint);font-size:11px}
+#viewDot .group[open]>summary {border-bottom:1px solid var(--line2)}
+#viewDot .group .inner {padding:6px 11px 10px}
+#viewDot .row {padding:5px 0;border-bottom:1px dashed var(--line2)}
+#viewDot .row:last-child {border-bottom:0}
+#viewDot .row .r1 {display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+#viewDot .row .nm {font-size:12.5px;color:var(--ink2);cursor:pointer}
+#viewDot .row .nm:hover {color:var(--accent)}
+#viewDot .row .val {font-size:11.5px;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+#viewDot .row input[type=range] {width:100%;height:16px;margin:1px 0 0;accent-color:var(--accent);cursor:pointer}
+#viewDot .row .src {font-size:10.5px;color:var(--faint);line-height:1.45}
+#viewDot .row.flash {background:var(--accent-soft);border-radius:6px;box-shadow:0 0 0 4px var(--accent-soft)}
+#viewDot .row.hidden {display:none}
+#viewDot .main {display:flex;flex-direction:column;gap:14px;min-width:0}
+#viewDot .viz-grid {display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:14px}
+#viewDot .viz {overflow:hidden}
+#viewDot .viz .v-body {padding:8px 10px 10px;display:flex;justify-content:center;background:radial-gradient(circle at 50% 35%,#fff 0%,#fbfcfe 100%)}
+#viewDot svg {width:100%;height:auto;display:block;touch-action:none}
+#viewDot #svgFace {max-height:330px}
+#viewDot #svgBody {max-height:330px}
+#viewDot #svgProfile {max-height:210px}
+#viewDot .ln-outline {stroke:#2b3a52;stroke-width:1.7;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#viewDot .ln-feature {stroke:#2f63d8;stroke-width:1.5;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#viewDot .ln-detail {stroke:#9aa9bf;stroke-width:1.05;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#viewDot .ln-axis {stroke:#c9d3e2;stroke-width:.9;stroke-dasharray:3 3;fill:none}
+#viewDot .ln-soft {stroke:#c2700d;stroke-width:1.15;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#viewDot .grid-l {stroke:#eef1f6;stroke-width:.5}
+#viewDot .pt {fill:#fff;stroke:#7d8ca6;stroke-width:.9;cursor:pointer}
+#viewDot .pt.anchor {fill:#2f63d8;stroke:#fff;stroke-width:1.1}
+#viewDot .pt.hl {fill:#c2700d;stroke:#fff;stroke-width:1.4;r:3.4}
+#viewDot .pt:hover {fill:#c2700d}
+#viewDot .lbl {fill:#6c7a90;font-size:5.6px;pointer-events:none}
+#viewDot .lbl.anchor {fill:#2f63d8;font-size:5.2px}
+#viewDot .cap {font-size:11.5px;color:var(--muted);padding:0 12px 10px;line-height:1.6}
+#viewDot .matrix {padding:10px 12px 12px}
+#viewDot .mx-row {display:grid;grid-template-columns:96px 1fr 58px;gap:8px;align-items:center;margin-bottom:6px;font-size:12px}
+#viewDot .mx-bar {height:9px;border-radius:6px;background:var(--line2);overflow:hidden}
+#viewDot .mx-bar i {display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#7ea4f5,#2f63d8)}
+#viewDot .mx-val {font-size:11px;color:var(--muted);text-align:right}
+#viewDot .mx-note {font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px;margin-top:8px;line-height:1.6}
+#viewDot .prompt-body {padding:12px 14px 14px}
+#viewDot .prompt-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+#viewDot textarea {width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font:12.5px/1.8 ui-monospace,Consolas,"Microsoft YaHei",monospace;color:var(--ink2);background:#fbfcfe;resize:vertical}
+#viewDot #prompt {height:190px}
+#viewDot #ioBox {height:96px}
+#viewDot .status {font-size:11.5px;color:var(--ok);min-height:18px;margin-top:5px}
+#viewDot .status.err {color:var(--warn)}
+#viewDot .src-body {padding:12px 14px;font-size:12px;color:var(--ink2);line-height:1.8}
+#viewDot .src-body b {color:var(--ink)}
+#viewDot .src-body code {background:var(--line2);padding:1px 5px;border-radius:4px;font-size:11.5px}
+#viewDot .src-body ul {margin:6px 0 0;padding-left:19px}
+#viewDot .warnbox {background:var(--warm-soft);border:1px solid #f2d9ae;border-radius:8px;padding:9px 11px;font-size:11.8px;color:#7a4d08;line-height:1.7;margin-bottom:10px}
+#viewDot #tip {position:fixed;z-index:99;display:none;background:#1c2534;color:#fff;font-size:11.5px;padding:5px 9px;border-radius:6px;pointer-events:none;box-shadow:0 6px 18px rgba(0,0,0,.2);white-space:nowrap}
+@media(max-width:1100px) {
+#viewDot .layout {grid-template-columns:1fr}
+#viewDot .side {position:static;max-height:none}
+#viewDot .side-body {max-height:420px}
+#viewDot .viz-grid {grid-template-columns:1fr}
+}

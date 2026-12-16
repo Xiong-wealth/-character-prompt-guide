@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:observatory-data-handoff",
+  "model": "seedance-2.5",
+  "record_kind": "example",
+  "code": "SD25-E003",
+  "slug": "observatory-data-handoff",
+  "title": {
+    "zh": "多素材：观测站数据交接"
+  },
+  "description": {
+    "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+  },
+  "category": "multi-reference",
+  "mode": "local-example",
+  "prompt": "【人物】\r\n巡检员对应@图片1，只采用五官、短发和橙色防风外套。\r\n档案员对应@图片2，只采用五官、眼镜和灰色针织开衫。\r\n两人的外貌、服装、动作和台词不互相交换。\r\n\r\n【道具】\r\n便携记录仪对应@图片3，只属于巡检员，全程只有一台。\r\n\r\n【场景】\r\n山顶观测站参考@图片4，只采用建筑结构、金属平台和阴天光线。\r\n资料室参考@图片5，只采用书架布局、木桌和室内暖光。\r\n\r\n【动作与声音】\r\n@视频1用于巡检员打开设备舱并取出存储卡的动作，不采用视频中的人物和场景。\r\n@音频1用于巡检员的音色和台词。\r\n\r\n【事件脚本】\r\n阶段一：巡检员独自站在山顶观测站的设备舱前，便携记录仪挂在腰间；他打开设备舱并取出唯一一张存储卡；结束时存储卡只在巡检员右手。\r\n阶段二：巡检员在观测站内把存储卡插入便携记录仪；结束时记录仪屏幕显示数据读取完成，存储卡仍在设备内。\r\n阶段三：画面切到资料室，档案员站在木桌内侧，巡检员站在桌外侧；巡检员把记录仪放到桌面中央并用自然的普通话说：{本周的观测数据已经导出。}\r\n阶段四：档案员拿起记录仪检查数据，巡检员自然闭口等待；结束时记录仪只在档案员手中。\r\n阶段五：档案员把记录仪放回桌面，两人共同看向屏幕上的完成状态，以人物身份、道具数量和站位清楚的中景收束。\r\n\r\n【保持一致】\r\n保持两人身份与服装、记录仪数量与归属、两个场景的空间方向和说话人关系稳定。\r\n",
+  "prompt_chars": 599,
+  "prompt_sha256": "04105fb2c83096bf6787f43e07bcae438649d7144641816a7e6c41653bde694b",
+  "hash": "0762c145621412edf230768a745a2e424acdb81eb32fe5ea5237a54d43ec8558",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 420,
+    "line_start": 396,
+    "prompt_sha256": "04105fb2c83096bf6787f43e07bcae438649d7144641816a7e6c41653bde694b",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": null,
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    396,
+    420
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

@@ -1,0 +1,1049 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-13T08:30:53+00:00",
+  "selection": "explicit-reviewed-allowlist-not-entire-library",
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+  "evidence_policy": {
+    "catalog_text_obtained": true,
+    "source_post_independently_verified": false,
+    "original_input_assets_obtained": false,
+    "result_media_downloaded": false,
+    "result_video_watched_in_full": false,
+    "independently_reproduced": false,
+    "note": "来源标签是原库声明，不是本工具的独立验证；结果视频、封面、素材标签均不等于原始输入。"
+  },
+  "counts": {
+    "total_active_library_records": 907,
+    "public_records": 31,
+    "public_by_model": {
+      "minimax-h3": 2,
+      "seedance-2.5": 29
+    },
+    "library_by_model_kind": [
+      {
+        "model": "minimax-h3",
+        "record_kind": "case",
+        "count": 550
+      },
+      {
+        "model": "seedance-2.5",
+        "record_kind": "case",
+        "count": 330
+      },
+      {
+        "model": "seedance-2.5",
+        "record_kind": "example",
+        "count": 9
+      },
+      {
+        "model": "seedance-2.5",
+        "record_kind": "template",
+        "count": 18
+      }
+    ],
+    "public_by_kind": {
+      "case": 4,
+      "example": 9,
+      "template": 18
+    }
+  },
+  "categories": [
+    "audio-editing",
+    "blockout",
+    "dialogue",
+    "editing",
+    "emotion",
+    "extension",
+    "generation",
+    "keyframes",
+    "multi-reference",
+    "product-commercial",
+    "product-demo",
+    "product-process",
+    "storyboard",
+    "timeline",
+    "vlog"
+  ],
+  "items": [
+    {
+      "id": "minimax-h3:luxury-perfume-commercial",
+      "model": "minimax-h3",
+      "record_kind": "case",
+      "code": "C081",
+      "slug": "luxury-perfume-commercial",
+      "title": {
+        "en": "Luxury perfume commercial",
+        "zh": "奢华香水商业片"
+      },
+      "description": {
+        "en": "A five-scene fragrance commercial covering reveal, macro detail, transformation, transition, and hero shot.",
+        "zh": "由揭晓、微距、变形、环境转场和最终英雄镜头组成的五场香水广告。"
+      },
+      "category": "product-commercial",
+      "mode": "text-to-video",
+      "prompt_chars": 1573,
+      "prompt_sha256": "e4ccb8dadae471157f41498a1a493ed277790ba76b5d6c6d89689acbddbf7440",
+      "hash": "d4f83309dd3106835c807b8282f0a42d75b79b398df1797983a9fe2f128d736b",
+      "source_url": "https://x.com/CaliraVal/status/2083059583308751079",
+      "detail_url": "https://liyichao0215-pixel.github.io/minimax-h3-prompts/?lang=zh#C081",
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/c6521dd5c83243d923e07402.json",
+      "source": {
+        "type": "public-catalog",
+        "catalog_url": "https://liyichao0215-pixel.github.io/minimax-h3-prompts/data/catalog.json",
+        "source_commit": "6041e8c7f541b925e45911084ff41e28e2bf9b5a"
+      }
+    },
+    {
+      "id": "minimax-h3:luxury-wireless-headphones-product-showcase-291312",
+      "model": "minimax-h3",
+      "record_kind": "case",
+      "code": "Q001",
+      "slug": "luxury-wireless-headphones-product-showcase-291312",
+      "title": {
+        "en": "Luxury wireless headphones product showcase",
+        "zh": "奢华无线耳机产品展示"
+      },
+      "description": {
+        "en": "Controls a studio product film from ear-cushion macro through slow hero rotation to an exploded acoustic-driver rebuild.",
+        "zh": "控制影棚产品片：从头垫微距、缓慢英雄旋转到声学单元爆炸视图再合拢。"
+      },
+      "category": "product-demo",
+      "mode": "text-to-video",
+      "prompt_chars": 1386,
+      "prompt_sha256": "c857c513c713c737259dec73c95f892b6ec88f3e386c24fad63c20461adfd7a6",
+      "hash": "80c179e7addfe1d48d9a69ba3cbab4f3c6163ad6a057433981dc0d707424e528",
+      "source_url": "https://x.com/LudovicCreator/status/2082783319075291312",
+      "detail_url": "https://liyichao0215-pixel.github.io/minimax-h3-prompts/?lang=zh#Q001",
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/f1bfdb979fce656868716553.json",
+      "source": {
+        "type": "public-catalog",
+        "catalog_url": "https://liyichao0215-pixel.github.io/minimax-h3-prompts/data/catalog.json",
+        "source_commit": "6041e8c7f541b925e45911084ff41e28e2bf9b5a"
+      }
+    },
+    {
+      "id": "seedance-2.5:morning-coffee-mini-dv-vlog",
+      "model": "seedance-2.5",
+      "record_kind": "case",
+      "code": "E041",
+      "slug": "morning-coffee-mini-dv-vlog",
+      "title": {
+        "en": "Morning Coffee Mini-DV Vlog",
+        "zh": "晨间咖啡 Mini-DV Vlog"
+      },
+      "description": {
+        "en": "30-second vlog prompt paired with a source-verified creator example and its output video.",
+        "zh": "30 秒晨间咖啡 Mini-DV Vlog提示词，保留来源、完整 Prompt 与对应输出视频。"
+      },
+      "category": "vlog",
+      "mode": "text-to-video",
+      "prompt_chars": 2234,
+      "prompt_sha256": "e7f44da6140a6f69e03a3d18ad64b289331623cac90201ce671f8fe5cffa36cc",
+      "hash": "802059893a76824d8326ac3e44a0858c9caf01c10302d804d448af6c4b49fad4",
+      "source_url": "https://x.com/Strength04_X/status/2083094742682787939",
+      "detail_url": "https://liyichao0215-pixel.github.io/seedance-2-5-prompts/?lang=zh#E041",
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/09122d4233477a2c5dbf379a.json",
+      "source": {
+        "type": "public-catalog",
+        "catalog_url": "https://liyichao0215-pixel.github.io/seedance-2-5-prompts/data/catalog.json",
+        "source_commit": "f0f2a40ec345aa6817b240fbd21d16e1858a71d6"
+      }
+    },
+    {
+      "id": "seedance-2.5:lunar-cafe-dialogue",
+      "model": "seedance-2.5",
+      "record_kind": "case",
+      "code": "M001",
+      "slug": "lunar-cafe-dialogue",
+      "title": {
+        "en": "Lunar Cafe Dialogue",
+        "zh": "月球咖啡馆对话"
+      },
+      "description": {
+        "en": "30-second dialogue prompt paired with a source-verified creator example and its output video.",
+        "zh": "30 秒月球咖啡馆对话提示词，保留来源、完整 Prompt 与对应输出视频。"
+      },
+      "category": "dialogue",
+      "mode": "text-to-video",
+      "prompt_chars": 6444,
+      "prompt_sha256": "cb9b1b891b05c1ca9a7ce72fdccbdc4aad4ed433879d0d5714ab778cb084b9d3",
+      "hash": "ecc59b0ecad08186c70e9f0523fbfa6b6477100fec91ac5495a4805e2f95425a",
+      "source_url": "https://x.com/digitalwindai/status/2083281155286085911",
+      "detail_url": "https://liyichao0215-pixel.github.io/seedance-2-5-prompts/?lang=zh#M001",
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/d7dea9a4c3e466be81261e3e.json",
+      "source": {
+        "type": "public-catalog",
+        "catalog_url": "https://liyichao0215-pixel.github.io/seedance-2-5-prompts/data/catalog.json",
+        "source_commit": "f0f2a40ec345aa6817b240fbd21d16e1858a71d6"
+      }
+    },
+    {
+      "id": "seedance-2.5:potter-vase",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E001",
+      "slug": "potter-vase",
+      "title": {
+        "zh": "基础生成：陶艺师拉坯"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "generation",
+      "mode": "local-example",
+      "prompt_chars": 123,
+      "prompt_sha256": "ccbf2b153f13103b14841579fd0489ecbb2ee27840c420e960f530b378c0b9fc",
+      "hash": "ac03da304fdfa91774a0c074d3c1c5330c5d0a558dc702737fa2c2cb69d313c1",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        271,
+        274
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/cf536cb30ddd7a2715e4496f.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 271,
+        "line_end": 274,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:wood-chair-repair",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E002",
+      "slug": "wood-chair-repair",
+      "title": {
+        "zh": "参考素材生成：修复旧木椅"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "generation",
+      "mode": "local-example",
+      "prompt_chars": 360,
+      "prompt_sha256": "d7c31745ed2527a11dab675af2dedca72dadc791311b9ffd5d1941e48c6deafc",
+      "hash": "c8f49206de099f2af95b319fbabc2655bc70fef35b379907f440c44eead86a09",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        309,
+        324
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/ca9e2eeedc78412066cfd159.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 309,
+        "line_end": 324,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:observatory-data-handoff",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E003",
+      "slug": "observatory-data-handoff",
+      "title": {
+        "zh": "多素材：观测站数据交接"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "multi-reference",
+      "mode": "local-example",
+      "prompt_chars": 599,
+      "prompt_sha256": "04105fb2c83096bf6787f43e07bcae438649d7144641816a7e6c41653bde694b",
+      "hash": "0762c145621412edf230768a745a2e424acdb81eb32fe5ea5237a54d43ec8558",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        396,
+        420
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/f51fbdbbd0806c410f32520f.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 396,
+        "line_end": 420,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:patrol-vehicle-edit",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E004",
+      "slug": "patrol-vehicle-edit",
+      "title": {
+        "zh": "视频编辑：巡逻车替换运动槽位"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "editing",
+      "mode": "local-example",
+      "prompt_chars": 344,
+      "prompt_sha256": "ebba6a3b65c29011d5b0df98b6d4b22153a9c9afd5b0479cab5f38d12f6007e7",
+      "hash": "ab122cc11d6b3cdca0c5ae569e826f83dab85dafec861ec83ffb67b7be9f3469",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        511,
+        524
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/8f7403534e522bc954f2e490.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 511,
+        "line_end": 524,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:gardener-basket-extension",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E005",
+      "slug": "gardener-basket-extension",
+      "title": {
+        "zh": "向后延长：园丁放置花篮"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "extension",
+      "mode": "local-example",
+      "prompt_chars": 327,
+      "prompt_sha256": "a809abe8a91e8e3b0120bc56f6d585d87fe84c92b6a1037481addb48bb024d73",
+      "hash": "a159d2cf50530f259d84dd008a9fe3ea88fe1bf5d5c8f2aa40ef9c5c7a4a8aa6",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        593,
+        602
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/e46037c9c5bb0df8a9a7a908.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 593,
+        "line_end": 602,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:cake-keyframes",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E006",
+      "slug": "cake-keyframes",
+      "title": {
+        "zh": "首尾帧：蛋糕装饰"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "keyframes",
+      "mode": "local-example",
+      "prompt_chars": 320,
+      "prompt_sha256": "9734469533f0da0f3d0c4ad7abea0a4b0561631d47a4ad4dd3cfe8f01c70b600",
+      "hash": "2043bcce1beed5d7088c9cec33b8a54c43e3f2f924d5e5de7ac14e7490b64dfa",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        665,
+        673
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/ab30febfc7a631e6acd4d65d.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 665,
+        "line_end": 673,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:returned-letter-emotion",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E007",
+      "slug": "returned-letter-emotion",
+      "title": {
+        "zh": "情绪：退信后的强装平静"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "emotion",
+      "mode": "local-example",
+      "prompt_chars": 150,
+      "prompt_sha256": "1d84c41dfdf7b11fa106041643e0549a1325f77283551c74471a1e00d6d345c9",
+      "hash": "5600ecc1e51bbfca843d774bc1cd5ef0ab1adb3aa90c674f15a297040b39379d",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        769,
+        772
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/69b7e12f228a0c0352b1af7b.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 769,
+        "line_end": 772,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:humidifier-process",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E008",
+      "slug": "humidifier-process",
+      "title": {
+        "zh": "产品流程：桌面加湿器"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "product-process",
+      "mode": "local-example",
+      "prompt_chars": 158,
+      "prompt_sha256": "4cd6dbf16ca8471506e6ea641af805c80efca0e81565a7c3cf5c9d71ca1bc239",
+      "hash": "8df1d713e3bd05170bf3e5573f731adea788b178840a5d5c8c05d452ce403964",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        825,
+        827
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/fa33f440b2696f46e2d23cb9.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 825,
+        "line_end": 827,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:barista-pourover-handoff",
+      "model": "seedance-2.5",
+      "record_kind": "example",
+      "code": "SD25-E009",
+      "slug": "barista-pourover-handoff",
+      "title": {
+        "zh": "完整输入到输出：咖啡师手冲交接"
+      },
+      "description": {
+        "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+      },
+      "category": "generation",
+      "mode": "local-example",
+      "prompt_chars": 308,
+      "prompt_sha256": "42e6943cb2df0130576a4da4bcee189dc063a514970b95fa75cee3e5cd9b60bd",
+      "hash": "61cb93842eeefe0760a6954078cd53fc10dc311072f284476568574fe9de5e7e",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        873,
+        884
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/1ec04d344380bdf19944dabd.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 873,
+        "line_end": 884,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:basic-generation",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T001",
+      "slug": "basic-generation",
+      "title": {
+        "zh": "基础生成模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "generation",
+      "mode": "local-template",
+      "prompt_chars": 82,
+      "prompt_sha256": "cb4e8c239c9f92802cd1898db559b38099d9e65837a13627125efa6e08dcb64e",
+      "hash": "505918097c5c9b22e06135fcfb69e80fdf1836a14881cd948a7cb68b27bc8019",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        260,
+        263
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/8a28b0f573da577bf4f92677.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 260,
+        "line_end": 263,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:reference-generation",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T002",
+      "slug": "reference-generation",
+      "title": {
+        "zh": "带参考素材生成模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "generation",
+      "mode": "local-template",
+      "prompt_chars": 390,
+      "prompt_sha256": "ca5c9b17bb478ba33c5cc73401707cb2d212a7201057c71a3b3283d5951229f1",
+      "hash": "78fff3a60f37824c0d83caf37583c53e6b803deff0b8f7dd59e90458f786496f",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        280,
+        301
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/51e027e1891738f8d63455db.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 280,
+        "line_end": 301,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:reference-type-groups",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T003",
+      "slug": "reference-type-groups",
+      "title": {
+        "zh": "多素材类型分组模块模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "multi-reference",
+      "mode": "local-template",
+      "prompt_chars": 267,
+      "prompt_sha256": "0358b78dafdb4debccb6dcf8014209ed028f589dcae01dbede8088591b44ba98",
+      "hash": "9c6c3028f17e80d951c86c146ef3fa2fe1e49b0e8b27435940dc5a51e59fd36e",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        342,
+        357
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/2950be09bf76c651734adee0.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 342,
+        "line_end": 357,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:subject-scene-activation",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T004",
+      "slug": "subject-scene-activation",
+      "title": {
+        "zh": "主体设定与分场景调用模块模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "multi-reference",
+      "mode": "local-template",
+      "prompt_chars": 242,
+      "prompt_sha256": "e7c94774ddf482f719ae8dfa409deb7ff083eff2f4f74dfac530608ff4dbbc55",
+      "hash": "0b7db4ac47bc5153e0c01d96d09e481f725ced65cc9b94dc3f5253aeb4d7744f",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        363,
+        378
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/15af70b995321f1bdba065af.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 363,
+        "line_end": 378,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:long-video-phases",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T005",
+      "slug": "long-video-phases",
+      "title": {
+        "zh": "长视频阶段模块模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "timeline",
+      "mode": "local-template",
+      "prompt_chars": 152,
+      "prompt_sha256": "a9b8801cefa4f76ccefd9a69e551d187838398d6529697ee9a48da6b251312b8",
+      "hash": "4a01ee0219034b3dd6b8337d9f64901b68ad663638a1c8e9429b0dfd1b894f79",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        434,
+        446
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/c5f2f787f8df3dec40b5d15a.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 434,
+        "line_end": 446,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:explicit-time-ranges",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T006",
+      "slug": "explicit-time-ranges",
+      "title": {
+        "zh": "显式数字时间段模块模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "timeline",
+      "mode": "local-template",
+      "prompt_chars": 95,
+      "prompt_sha256": "c94fafec5c45e6e3178682221a596dec854f486f6304280b79c68f813107cd38",
+      "hash": "d8ea53e9aeddfefef05d38ebda57f4fa271f9d8bc26c08c2f80e181f86a41d8a",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        462,
+        464
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/f2fbd8db8bd1b41f469802fb.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 462,
+        "line_end": 464,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:video-editing",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T007",
+      "slug": "video-editing",
+      "title": {
+        "zh": "视频编辑模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "editing",
+      "mode": "local-template",
+      "prompt_chars": 339,
+      "prompt_sha256": "006e648f47e485415a1374f8550f8d44a172c0a16bb541abe8574a8128190842",
+      "hash": "8830fb2293b79cf2de0b8c97cfc15a262ebe0895d222ac89c121ab6525a611ad",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        488,
+        503
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/9d46c233caf370f298a56656.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 488,
+        "line_end": 503,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:audio-editing",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T008",
+      "slug": "audio-editing",
+      "title": {
+        "zh": "声音编辑模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "audio-editing",
+      "mode": "local-template",
+      "prompt_chars": 264,
+      "prompt_sha256": "1e27da9981742b98f3046565a4dcdc285ecc8a4b144c95489bcd1600e5ef5a39",
+      "hash": "05f747ab5a20e812b2e9c7dc35b5c178caf93ea20f5290cdd585fd162791808f",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        547,
+        560
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/75908541f7c5c5e56514a07f.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 547,
+        "line_end": 560,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:extend-backward",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T009",
+      "slug": "extend-backward",
+      "title": {
+        "zh": "向后延长模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "extension",
+      "mode": "local-template",
+      "prompt_chars": 234,
+      "prompt_sha256": "327d2d00321e97d151b5f0bcf824451c01ffa55052c3c46bb0eb9edbf1730dfb",
+      "hash": "3e3c09522e19d796254342a05e2887d4a8a4537832058073f59be1534d433d0f",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        580,
+        587
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/d4bbb500dfcceff363d15c44.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 580,
+        "line_end": 587,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:extend-forward",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T010",
+      "slug": "extend-forward",
+      "title": {
+        "zh": "向前延长模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "extension",
+      "mode": "local-template",
+      "prompt_chars": 263,
+      "prompt_sha256": "2300aaab28f4a4dcdef6e9c209d8edf28bfe5e485f1a8e73e81379fc3210feab",
+      "hash": "bcd05f397aea4f734a54cfc3e021979ff66005e432d74d75d233a2e0c8208021",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        612,
+        620
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/37ca82b934aaad693ac0a383.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 612,
+        "line_end": 620,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:first-frame",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T011",
+      "slug": "first-frame",
+      "title": {
+        "zh": "首帧加其他参考模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "keyframes",
+      "mode": "local-template",
+      "prompt_chars": 185,
+      "prompt_sha256": "e8b8218c266194e0657a434c73f344260989cd9aea7a230dcbf6f593cdcd44ce",
+      "hash": "ae5a6614449dbdc8c089d42aa658c1bdfb39ca85d56bdee30525c33a4570a8d0",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        638,
+        644
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/44eabe3dca344234f1cc3768.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 638,
+        "line_end": 644,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:first-last-frames",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T012",
+      "slug": "first-last-frames",
+      "title": {
+        "zh": "首尾帧加其他参考模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "keyframes",
+      "mode": "local-template",
+      "prompt_chars": 286,
+      "prompt_sha256": "277583e7e3e85f84903d0cbf0dd5e1cda31289c50b3597983b2dd068cdfc2b0f",
+      "hash": "94ceab26a82464527dd09e3af35692603a569b46fdf6baeed030f3de595990e7",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        650,
+        659
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/d79ecf2b5e4a13dd42a805b4.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 650,
+        "line_end": 659,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:ordered-keyframes",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T013",
+      "slug": "ordered-keyframes",
+      "title": {
+        "zh": "多关键帧顺序控制模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "keyframes",
+      "mode": "local-template",
+      "prompt_chars": 261,
+      "prompt_sha256": "9a283d2e2da15f84338a80c23632057696d120214546238a8959455807d832b7",
+      "hash": "6a5685d20f9dd7d1eeffaba503dac76ce9f5f43b42c7077b436308a44efcaa01",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        683,
+        693
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/7eb253ad2ced1f968d07baa2.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 683,
+        "line_end": 693,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:grid-storyboard",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T014",
+      "slug": "grid-storyboard",
+      "title": {
+        "zh": "宫格分镜与故事板模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "storyboard",
+      "mode": "local-template",
+      "prompt_chars": 229,
+      "prompt_sha256": "e8861e6ab872e241a66da64a1626563dcd92a470690528015804af3455a8e07e",
+      "hash": "e2300bf62655dfe53a5816e15c32c9abe7160b77478c1e3a44fd1f351868de9d",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        701,
+        710
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/6ee0a03d272c87dada0ab1b9.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 701,
+        "line_end": 710,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:coarse-blockout",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T015",
+      "slug": "coarse-blockout",
+      "title": {
+        "zh": "粗粒度白模模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "blockout",
+      "mode": "local-template",
+      "prompt_chars": 283,
+      "prompt_sha256": "5acb6ad6975ce9d94e8dabda4cc1560b506b21488a9a3ce1e5d219897b7134f6",
+      "hash": "478fd25dbb1c660426b40f20d26419ff24a5e0616a25574ad358c2496f3d7065",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        725,
+        733
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/fac71e66c2403ab8c2276b70.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 725,
+        "line_end": 733,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:detailed-blockout",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T016",
+      "slug": "detailed-blockout",
+      "title": {
+        "zh": "细粒度白模模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "blockout",
+      "mode": "local-template",
+      "prompt_chars": 217,
+      "prompt_sha256": "abcb6788bd9b364e6be83feb82e76cdca3590b93f71ac36e4cb8f4aec5bfd93c",
+      "hash": "98b6e23d7b824ee0c80ee5e8c29b8f69c11239ab33d8d033e88c03695321c607",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        739,
+        744
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/d81ad559109ab1876b35d24f.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 739,
+        "line_end": 744,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:observable-emotion",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T017",
+      "slug": "observable-emotion",
+      "title": {
+        "zh": "情绪可观察表现模块模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "emotion",
+      "mode": "local-template",
+      "prompt_chars": 111,
+      "prompt_sha256": "d92e20d56e14888df5098af36564e4311cbe1ee3e44961a07c8fc8e1c433420f",
+      "hash": "42ee9a62d944229916af1946991063906f3cd92ba0a3e7d4e5b222a8892e31f5",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        760,
+        763
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/e931992eb1acfa5a960c8673.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 760,
+        "line_end": 763,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    },
+    {
+      "id": "seedance-2.5:product-process",
+      "model": "seedance-2.5",
+      "record_kind": "template",
+      "code": "SD25-T018",
+      "slug": "product-process",
+      "title": {
+        "zh": "产品实体流程模块模板"
+      },
+      "description": {
+        "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+      },
+      "category": "product-process",
+      "mode": "local-template",
+      "prompt_chars": 130,
+      "prompt_sha256": "90f511e83bb6ae2c6f5629fecab103a587bada33ec21465f3ced5a0d4c94b5b4",
+      "hash": "d6376a6615a4e26dcd1a5612bb8ccb339c1eadbaa1ce0cf52a2a8d61512b4974",
+      "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+      "source_lines": [
+        817,
+        819
+      ],
+      "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+      "detail_path": "details/3d7d61d5281071bd8e70a8e6.json",
+      "source": {
+        "type": "local-skill",
+        "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+        "line_start": 817,
+        "line_end": 819,
+        "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87"
+      }
+    }
+  ]
+}

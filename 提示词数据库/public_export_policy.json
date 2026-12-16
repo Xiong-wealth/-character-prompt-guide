@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "selection": "explicit-reviewed-allowlist",
+  "review_scope": "仅核对下列完整文字为普通产品、日常创作示例或模板；未对未列入白名单的第三方条目作安全背书。未知字段、媒体 URL、宿主机绝对路径不导出。",
+  "rights": "内容安全核对不是版权授权；第三方许可未知，不宣称可商用或可公开再分发。当前产物仅写入本地，未发布到网络。",
+  "reviewed_minimax_record_hashes": {
+    "minimax-h3:luxury-wireless-headphones-product-showcase-291312": "80c179e7addfe1d48d9a69ba3cbab4f3c6163ad6a057433981dc0d707424e528",
+    "minimax-h3:luxury-perfume-commercial": "d4f83309dd3106835c807b8282f0a42d75b79b398df1797983a9fe2f128d736b"
+  },
+  "reviewed_record_hashes": {
+    "seedance-2.5:lunar-cafe-dialogue": "ecc59b0ecad08186c70e9f0523fbfa6b6477100fec91ac5495a4805e2f95425a",
+    "seedance-2.5:morning-coffee-mini-dv-vlog": "802059893a76824d8326ac3e44a0858c9caf01c10302d804d448af6c4b49fad4"
+  },
+  "reviewed_seedance_file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+  "allowed_ids": [
+    "seedance-2.5:lunar-cafe-dialogue",
+    "seedance-2.5:morning-coffee-mini-dv-vlog",
+    "minimax-h3:luxury-wireless-headphones-product-showcase-291312",
+    "minimax-h3:luxury-perfume-commercial",
+    "seedance-2.5:potter-vase",
+    "seedance-2.5:wood-chair-repair",
+    "seedance-2.5:observatory-data-handoff",
+    "seedance-2.5:patrol-vehicle-edit",
+    "seedance-2.5:gardener-basket-extension",
+    "seedance-2.5:cake-keyframes",
+    "seedance-2.5:returned-letter-emotion",
+    "seedance-2.5:humidifier-process",
+    "seedance-2.5:barista-pourover-handoff",
+    "seedance-2.5:basic-generation",
+    "seedance-2.5:reference-generation",
+    "seedance-2.5:reference-type-groups",
+    "seedance-2.5:subject-scene-activation",
+    "seedance-2.5:long-video-phases",
+    "seedance-2.5:explicit-time-ranges",
+    "seedance-2.5:video-editing",
+    "seedance-2.5:audio-editing",
+    "seedance-2.5:extend-backward",
+    "seedance-2.5:extend-forward",
+    "seedance-2.5:first-frame",
+    "seedance-2.5:first-last-frames",
+    "seedance-2.5:ordered-keyframes",
+    "seedance-2.5:grid-storyboard",
+    "seedance-2.5:coarse-blockout",
+    "seedance-2.5:detailed-blockout",
+    "seedance-2.5:observable-emotion",
+    "seedance-2.5:product-process"
+  ]
+}

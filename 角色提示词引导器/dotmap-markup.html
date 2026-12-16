@@ -1,0 +1,111 @@
+
+<header>
+  <h1>人物特征点阵图 <span style="font-size:12px;font-weight:400;opacity:.8">/ Flova 人物描写参数工作台</span></h1>
+  <p>把人物全身与面部的可调特征映射成「点」，再用「线」连出基本人形与脸部结构；拖动左侧任意参数，三张点阵图与右侧提示词实时更新。点击图上的蓝点可反向定位到对应参数。</p>
+  <div class="hdr-tags">
+    <span>40 项可调特征</span><span>正面脸 / 侧面头 / 全身 三视图</span><span>点 + 线 + 骨架</span><span>六组面容差异矩阵</span><span>导出可观察语言提示词</span><span>零外部依赖 · 单文件</span>
+  </div>
+</header>
+<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)">
+  <div id="dmApplied" style="display:none;color:var(--ok);font-weight:600;margin-right:auto">✓ 已写入引导器：最终提示词的人物描写由点阵图参数驱动（见「结果与五版」）</div>
+  <button class="primary" onclick="DM.applyToGuide()">应用到引导器（写入面部/体型/妆发描写）</button>
+  <button class="ghost" onclick="DM.clearFromGuide()">从引导器清除</button>
+</div>
+
+
+<div class="layout">
+  <aside class="card side">
+    <div class="toolbar">
+      <select id="preset" title="载入预设（来自 face-design 六方向 / 顶级建模脸 FACE 预设）">
+        <option value="">— 载入预设 —</option>
+      </select>
+      <button id="btnRandom" class="ghost">随机一版</button>
+      <button id="btnReset" class="ghost">重置</button>
+      <button id="btnToggleAll" class="ghost">展开全部</button>
+    </div>
+    <div class="side-body">
+      <div class="warnbox"><b>关于「额宽多少」：</b>Flova 导演选角 / 角色三视图明确写的是「不需要毫米或固定黄金比例」，用<b>可观察的相对关系</b>描述。因此这里滑块是 −2 ~ +2 的<b>相对档位</b>，不是毫米；导出的提示词也只写「额部略宽 / 眼距约一鼻宽」这类结构语言。唯一允许的数字是头身比与肩宽头宽比。</div>
+
+      <div class="topic-box" style="margin-top:0">
+        <div class="t-hd"><b style="color:var(--ink2)">风格选项（明确词表，单选）</b><span id="optCount"></span></div>
+        <div class="opt-grid" id="optGrid"></div>
+        <div class="topic-box" style="margin:6px 0 0;background:#fff">
+          <div class="t-hd"><span>题材美学词 · 最多 3 个</span><span id="topicCount">0 / 3</span></div>
+          <div class="topic-list" id="topicList"></div>
+        </div>
+      </div>
+
+      <input id="search" class="search" type="text" placeholder="搜索特征，如：额 / 眼 / 鼻 / 肩 …">
+      <div id="paramGroups"></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="viz-grid">
+      <section class="card viz">
+        <h2>① 面部正面点阵 <small>骨相 · 五官布局 · 锚点</small></h2>
+        <div class="v-body"><svg id="svgFace" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="cap">实线深灰＝脸型外轮廓；蓝线＝眉／眼／鼻／唇结构；浅灰＝发际与耳；虚线＝面部中轴。蓝点为可调特征锚点。</div>
+      </section>
+
+      <section class="card viz">
+        <h2>② 全身正面点阵 <small>头身比 · 肩颈 · 四肢骨架</small></h2>
+        <div class="v-body"><svg id="svgBody" viewBox="0 0 200 400" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="cap">头高随「头身比」真实变化；肩宽、颈长、躯干／腿长、四肢粗细、重心偏移均驱动点位与连线。</div>
+      </section>
+
+      <section class="card viz">
+        <h2>③ 头部侧面点阵 <small>面部折叠度 · 鼻梁凸度 · 下巴前突</small></h2>
+        <div class="v-body"><svg id="svgProfile" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="cap">正面看不出的「鼻梁凸度 / 面部折叠度 / 颏部前突」在侧面点阵上直接可见。</div>
+      </section>
+
+      <section class="card viz">
+        <h2>④ 六组面容差异矩阵 <small>导演选角 casting-variation</small></h2>
+        <div class="matrix" id="matrix"></div>
+        <div class="cap mx-note" style="padding:0 12px 12px">条形＝该组当前偏离「标准脸」的结构强度。做 5 版选角时，任意两版需至少 4 组明显不同，其中至少 2 组来自骨相／眼部结构／五官布局；本图只做文字层设计，<b>未实看出图，不判定长相差异已通过</b>。</div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>显示开关 <small>点 / 线 / 标签 / 网格</small></h2>
+      <div class="prompt-tools" style="padding:10px 14px 0;margin:0" id="showToggles"></div>
+      <div style="height:8px"></div>
+    </section>
+
+    <section class="card">
+      <h2>人物描写提示词 <small>按 Skill 可观察语言规范生成 · 实时更新</small></h2>
+      <div class="prompt-body">
+        <div class="prompt-tools">
+          <button id="btnFull" class="primary">完整提示词</button>
+          <button id="btnBrief" class="ghost">仅人物描述</button>
+          <button id="btnCopy" class="ghost">复制提示词</button>
+          <button id="btnExport" class="ghost">导出参数到下方</button>
+          <button id="btnImport" class="ghost">从下方导入参数</button>
+          <span id="pLen" style="font-size:11.5px;color:var(--muted)"></span>
+        </div>
+        <textarea id="prompt" spellcheck="false"></textarea>
+        <div class="status" id="status"></div>
+        <details id="ioDetails" style="margin-top:8px">
+          <summary style="cursor:pointer;font-size:12px;color:var(--muted)">参数 JSON（保存 / 复用 / 交给 agent）</summary>
+          <textarea id="ioBox" spellcheck="false" style="margin-top:8px" placeholder="点「导出参数到下方」生成 JSON；或粘贴 JSON 后点「从下方导入参数」。"></textarea>
+        </details>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>参数来源与边界 <small>可追溯</small></h2>
+      <div class="src-body">
+        <ul>
+          <li><b>头部骨相 9 项 / 五官 19 项</b>：《导演选角 · face-design》七组必备面部字段、《casting-variation》面容六组、《角色三视图 / 无头三视图》顶级骨相与颜值建模、《顶级建模脸》CUSTOM_FACE 候选库。</li>
+          <li><b>体型 8 项</b>：《AI 选角导演》身材气质校准（7 / 8 / 8.5–9 / 3–4 头身，肩宽 1.6 / 2 头宽）、《角色三视图》身材比例与体态、《2D手绘风短片》头—颈—肩比例反差。</li>
+          <li><b>妆发轮廓 4 项</b>：《casting-variation》造型五组之「妆发和脸周体积」「服装主轮廓与比例」。</li>
+          <li><b>风格词表</b>：《导演选角 · style-lexicon》九宫格固定风格词与地区题材索引、《角色三视图》六画风、《多视图人物角色设定图》五风格卡片、《顶级建模脸》CONTRAST / PROFILE / 光学分支、《游戏角色设计生成器》art-style。</li>
+          <li><b>展示规格</b>：纯白无缝背景；左侧正脸头肩近景，右侧全身正 / 侧 / 背三视图；柔和中性塑形光；同身份、同造型、同年龄感。</li>
+        </ul>
+        <div style="margin-top:8px;color:var(--muted)">本工具只做<b>文本层与结构层</b>设计，不生成图片、不调用生图模型、不消耗额度。点阵图是几何示意，不是真实人脸或渲染结果；按 Skill 要求，未实看新图不得声称长相、强差异或一致性已通过。</div>
+      </div>
+    </section>
+  </main>
+</div>
+<div id="tip"></div>

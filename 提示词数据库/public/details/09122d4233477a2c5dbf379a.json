@@ -1,0 +1,49 @@
+{
+  "id": "seedance-2.5:morning-coffee-mini-dv-vlog",
+  "model": "seedance-2.5",
+  "record_kind": "case",
+  "code": "E041",
+  "slug": "morning-coffee-mini-dv-vlog",
+  "title": {
+    "en": "Morning Coffee Mini-DV Vlog",
+    "zh": "晨间咖啡 Mini-DV Vlog"
+  },
+  "description": {
+    "en": "30-second vlog prompt paired with a source-verified creator example and its output video.",
+    "zh": "30 秒晨间咖啡 Mini-DV Vlog提示词，保留来源、完整 Prompt 与对应输出视频。"
+  },
+  "category": "vlog",
+  "mode": "text-to-video",
+  "prompt": "CAMERA / LOOK: Handheld mini DV camcorder footage filmed by the subject herself. Slight hand shake, occasional focus hunting, imperfect framing, natural zoom adjustments, soft tape-like image quality, subtle grain, realistic auto-exposure shifts from bright kitchen morning light. Natural skin tones, mild motion blur, authentic consumer camcorder aesthetic.\nSTYLE: Cozy coffee-prep vlog with gentle ASMR elements. Relaxed pacing, minimal dialogue, candid moments. Focus on satisfying sounds: bean grinder whirring, portafilter tamping, steam wand hissing, cup clinking, milk frothing.\nSUBJECT: Young man in his mid-20s, plain t-shirt, hair slightly tousled, minimal accessories. Calm, focused energy while making his morning coffee.\nSETTING: Small kitchen counter with an espresso machine on a bright morning. Natural daylight, coffee beans and a mug nearby, quiet atmosphere.\nSTORYBOARD:\n→ (3s, propped medium shot) Places camera on the counter, switches on the machine. \"Morning coffee, the proper way.\"\n→ (3s, overhead shot) Grinds fresh coffee beans, fine grounds falling into the portafilter.\n→ (3s, close-up) Tamps the grounds down firmly and evenly.\n→ (3s, handheld shot) Locks the portafilter into the machine. \"Here we go.\"\n→ (3s, detail shot) Espresso streams slowly into a small cup. No dialogue.\n→ (3s, medium shot) Pours cold milk into a small steel pitcher. \"Time for the milk.\"\n→ (3s, macro shot) Steam wand hissing as it froths the milk.\n→ (3s, propped shot) Pours frothed milk carefully over the espresso, forming light layers.\n→ (3s, warm ending shot) Holds the finished cup, takes a small sip, satisfied smile. \"That's exactly what I needed.\"\n→ (3s, final shot) Reaches toward camera, still holding the cup. \"See you later.\" Hand covers lens as recording ends.\nAUDIO NOTES: Natural kitchen ambience — grinder whirring, tamping, steam hissing, milk pouring should be clearly audible. Dialogue quiet and casual.\nREALISM NOTES: Authentic body language, natural blinking, genuine focused smiles, occasional careful pauses while pouring, imperfect framing, focus breathing, bright morning light shifts. Should resemble a genuine personal coffee vlog on a consumer camcorder, not a commercial or AI-generated production.",
+  "prompt_chars": 2234,
+  "prompt_sha256": "e7f44da6140a6f69e03a3d18ad64b289331623cac90201ce671f8fe5cffa36cc",
+  "hash": "802059893a76824d8326ac3e44a0858c9caf01c10302d804d448af6c4b49fad4",
+  "provenance": {
+    "catalog_captured_on": "2026-11-05",
+    "catalog_url": "https://liyichao0215-pixel.github.io/seedance-2-5-prompts/data/catalog.json",
+    "commit_status": "catalog-declared-not-independently-verified",
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": true,
+      "independently_reproduced": false,
+      "note": "来源标签是原库声明，不是本工具的独立验证；结果视频、封面、素材标签均不等于原始输入。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "fetched_at": "2026-11-12T13:54:19+00:00",
+    "record_locator": {
+      "array": "items",
+      "code": "E041",
+      "slug": "morning-coffee-mini-dv-vlog"
+    },
+    "snapshot_sha256": "579bbdd244e89773804985d429334abbc8726e8534d8ae9f8e26106bd8a0b75a",
+    "source_commit": "f0f2a40ec345aa6817b240fbd21d16e1858a71d6",
+    "source_updated_at": "2026-09-07",
+    "type": "public-catalog"
+  },
+  "source_url": "https://x.com/Strength04_X/status/2083094742682787939",
+  "detail_url": "https://liyichao0215-pixel.github.io/seedance-2-5-prompts/?lang=zh#E041",
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

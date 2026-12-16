@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:detailed-blockout",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T016",
+  "slug": "detailed-blockout",
+  "title": {
+    "zh": "细粒度白模模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "blockout",
+  "mode": "local-template",
+  "prompt": "@视频1是细粒度白模参考，保持<主体结构、动作、空间布局、机位、运镜和切镜>，不采用原有灰模材质、空白背景和制作标记。\r\n@图片1定义<主体>的<人物形象、材质、颜色或表面细节>。\r\n@图片2定义<场景>的<空间、材质、光线或视觉风格>。\r\n\r\n将@视频1中的<主体>重渲染为<最终主体>，场景重渲染为<最终场景>。\r\n保持@视频1中的<结构、动作、镜头和空间关系>，画面呈现<材质、色彩和风格>，声音包括<环境声、音效或音乐>。\r\n",
+  "prompt_chars": 217,
+  "prompt_sha256": "abcb6788bd9b364e6be83feb82e76cdca3590b93f71ac36e4cb8f4aec5bfd93c",
+  "hash": "98b6e23d7b824ee0c80ee5e8c29b8f69c11239ab33d8d033e88c03695321c607",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 744,
+    "line_start": 739,
+    "prompt_sha256": "abcb6788bd9b364e6be83feb82e76cdca3590b93f71ac36e4cb8f4aec5bfd93c",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    739,
+    744
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

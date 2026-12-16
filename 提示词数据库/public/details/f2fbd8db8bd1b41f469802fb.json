@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:explicit-time-ranges",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T006",
+  "slug": "explicit-time-ranges",
+  "title": {
+    "zh": "显式数字时间段模块模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "timeline",
+  "mode": "local-template",
+  "prompt": "0-5秒：<开始状态>；<主要事件>；结束时<可观察状态>。\r\n5-10秒：承接上一段的<状态>；<主要事件>；结束时<可观察状态>。\r\n10-15秒：<收束事件>；结束时<最终状态>。\r\n",
+  "prompt_chars": 95,
+  "prompt_sha256": "c94fafec5c45e6e3178682221a596dec854f486f6304280b79c68f813107cd38",
+  "hash": "d8ea53e9aeddfefef05d38ebda57f4fa271f9d8bc26c08c2f80e181f86a41d8a",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 464,
+    "line_start": 462,
+    "prompt_sha256": "c94fafec5c45e6e3178682221a596dec854f486f6304280b79c68f813107cd38",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "module",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    462,
+    464
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

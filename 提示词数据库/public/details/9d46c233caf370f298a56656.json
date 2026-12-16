@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:video-editing",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T007",
+  "slug": "video-editing",
+  "title": {
+    "zh": "视频编辑模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "editing",
+  "mode": "local-template",
+  "prompt": "【编辑目标】\r\n编辑@视频1，只把<原对象或区域>修改为<目标内容>。\r\n\r\n【原视频职责】\r\n@视频1是唯一编辑母版，负责原始场景、机位、镜头运动、动作轨迹、遮挡关系和事件顺序。\r\n\r\n【目标素材职责】\r\n@图片1用于<目标主体、背景或商品>的<外观、结构或材质>，不采用<无关背景、人物或构图>。\r\n\r\n【编辑对象与范围】\r\n只修改<明确对象和区域>。全片目标对象数量为<数量>。不修改<需要保持的内容>。\r\n除以上明确修改对象外，@视频1中其他可见人物、道具和背景元素保持原样，不参与替换或删除。\r\n\r\n【时间线继承】\r\n<目标对象>继承<原对象>每次出现、运动、遮挡和离开的时点、持续时长、路径与速度变化。\r\n其他人物动作、镜头运动、镜头切换和事件顺序保持@视频1。\r\n",
+  "prompt_chars": 339,
+  "prompt_sha256": "006e648f47e485415a1374f8550f8d44a172c0a16bb541abe8574a8128190842",
+  "hash": "8830fb2293b79cf2de0b8c97cfc15a262ebe0895d222ac89c121ab6525a611ad",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 503,
+    "line_start": 488,
+    "prompt_sha256": "006e648f47e485415a1374f8550f8d44a172c0a16bb541abe8574a8128190842",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    488,
+    503
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

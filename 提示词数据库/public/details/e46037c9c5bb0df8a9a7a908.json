@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:gardener-basket-extension",
+  "model": "seedance-2.5",
+  "record_kind": "example",
+  "code": "SD25-E005",
+  "slug": "gardener-basket-extension",
+  "title": {
+    "zh": "向后延长：园丁放置花篮"
+  },
+  "description": {
+    "zh": "本地 skill 的明确填写示例；非外部检索案例、非生成结果。"
+  },
+  "category": "extension",
+  "mode": "local-example",
+  "prompt": "@视频1是需要向后延长的原视频。\r\n@图片1用于园丁的五官、短发和浅绿色工作围裙，不采用图片背景。\r\n@图片2用于藤编花篮的结构和材质，不采用图片中的花园与人物。\r\n\r\n向后延长@视频1。延长片段的第一个画面直接承接@视频1的尾帧：保持温室工作台、园丁的位置与朝向、木架位置、固定中景机位和午后侧光连续，其他参考素材不替代这个边界画面。\r\n\r\n随后，园丁从工作台下方拿起@图片2定义的藤编花篮，用双手把花篮放到身后木架的中层。结束时花篮只在木架中层，园丁松开双手并后退半步。\r\n\r\n延长过程中保持园丁面部与围裙、温室布局、木架位置、镜头方向和温室环境声连续。\r\n园丁和花篮始终分别保持为同一个连续对象，不重复、不分裂，身体结构和花篮部件数量保持稳定。\r\n",
+  "prompt_chars": 327,
+  "prompt_sha256": "a809abe8a91e8e3b0120bc56f6d585d87fe84c92b6a1037481addb48bb024d73",
+  "hash": "a159d2cf50530f259d84dd008a9fe3ea88fe1bf5d5c8f2aa40ef9c5c7a4a8aa6",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 602,
+    "line_start": 593,
+    "prompt_sha256": "a809abe8a91e8e3b0120bc56f6d585d87fe84c92b6a1037481addb48bb024d73",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": null,
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    593,
+    602
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

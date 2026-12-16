@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:subject-scene-activation",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T004",
+  "slug": "subject-scene-activation",
+  "title": {
+    "zh": "主体设定与分场景调用模块模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "multi-reference",
+  "mode": "local-template",
+  "prompt": "【主体设定：人物A】\r\n外貌与服装：@图片1。\r\n固定道具：@图片3中的<道具A>。\r\n允许场景：<场景A>和<场景B>。\r\n动作参考：@视频1的<动作>。\r\n不采用：<其他主体的服装、道具或声音>。\r\n\r\n场景一｜<场景名称>\r\n使用：<本场景激活的主体、道具、场景、动作和声音>。\r\n事件：<一个主要事件>。\r\n结束时：<可观察状态>。\r\n\r\n场景二｜<场景名称>\r\n使用：<本场景激活的主体、道具、场景、动作和声音>。\r\n事件：<一个主要事件>。\r\n结束时：<可观察状态>。\r\n",
+  "prompt_chars": 242,
+  "prompt_sha256": "e7c94774ddf482f719ae8dfa409deb7ff083eff2f4f74dfac530608ff4dbbc55",
+  "hash": "0b7db4ac47bc5153e0c01d96d09e481f725ced65cc9b94dc3f5253aeb4d7744f",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 378,
+    "line_start": 363,
+    "prompt_sha256": "e7c94774ddf482f719ae8dfa409deb7ff083eff2f4f74dfac530608ff4dbbc55",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "module",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    363,
+    378
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}

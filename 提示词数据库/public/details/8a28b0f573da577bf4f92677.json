@@ -1,0 +1,48 @@
+{
+  "id": "seedance-2.5:basic-generation",
+  "model": "seedance-2.5",
+  "record_kind": "template",
+  "code": "SD25-T001",
+  "slug": "basic-generation",
+  "title": {
+    "zh": "基础生成模板"
+  },
+  "description": {
+    "zh": "本地 skill 原始模板，含未填占位符；模块模板不等于完整任务提示词。"
+  },
+  "category": "generation",
+  "mode": "local-template",
+  "prompt": "<主体>在<场景与环境>中<主要动作或事件>。\r\n画面呈现<视觉风格或情绪>。\r\n镜头采用<景别、机位、运镜或切镜>。\r\n声音包括<对白、环境声、音效或音乐>。\r\n",
+  "prompt_chars": 82,
+  "prompt_sha256": "cb4e8c239c9f92802cd1898db559b38099d9e65837a13627125efa6e08dcb64e",
+  "hash": "505918097c5c9b22e06135fcfb69e80fdf1836a14881cd948a7cb68b27bc8019",
+  "provenance": {
+    "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。",
+    "evidence": {
+      "catalog_text_obtained": false,
+      "independently_reproduced": false,
+      "local_skill_text_obtained": true,
+      "note": "仅提取本地文档文字；文档中的查看素材叙述是示例情境，本次未取得或查看该素材。",
+      "original_input_assets_obtained": false,
+      "result_media_downloaded": false,
+      "result_video_watched_in_full": false,
+      "source_post_independently_verified": false
+    },
+    "external_seedance_search": false,
+    "extracted_at": "2026-11-13T08:30:53+00:00",
+    "extraction": "explicit-reviewed-complete-fenced-block",
+    "file_sha256": "ff57e43368439450514e7a8b40cc1052257d9e709db7addc4c0599e1e2045b87",
+    "line_end": 263,
+    "line_start": 260,
+    "prompt_sha256": "cb4e8c239c9f92802cd1898db559b38099d9e65837a13627125efa6e08dcb64e",
+    "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+    "template_scope": "task",
+    "type": "local-skill"
+  },
+  "source_file": "Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md",
+  "source_lines": [
+    260,
+    263
+  ],
+  "copyright": "第三方数据版权及许可未知；公开可读取不等于获准转载、改编或商用，使用前须另行核实。"
+}
