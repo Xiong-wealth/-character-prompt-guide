@@ -100,6 +100,52 @@
   }
   function available() { return backendOk === true; }
 
+  /* ---------------- 在线演示降级（本机服务不可用时） ----------------
+   * 加载时静默探测一次本机服务：3 秒超时，失败不抛异常、不阻塞首屏。
+   * 线上 Pages 打开时 127.0.0.1 必然不可达（混合内容被浏览器阻断），
+   * 这里提前讲清「哪些功能仍可用」，而不是等用户点了才看到报错。 */
+  function quickProbe() {
+    return new Promise(function (resolve) {
+      if (!BASE || typeof fetch !== 'function') { resolve(false); return; }
+      var done = false, ctl = null;
+      var timer = setTimeout(function () {
+        if (done) return; done = true;
+        try { if (ctl) ctl.abort(); } catch (e) { }
+        resolve(false);
+      }, 3000);
+      function fin(v) { if (done) return; done = true; clearTimeout(timer); resolve(v); }
+      try {
+        if (typeof AbortController === 'function') ctl = new AbortController();
+        fetch(String(BASE).replace(/\/+$/, '') + '/api/storage/config', {
+          method: 'GET', cache: 'no-store', signal: ctl ? ctl.signal : undefined
+        }).then(function (r) { fin(!!(r && r.ok)); }).catch(function () { fin(false); });
+      } catch (e) { fin(false); }
+    });
+  }
+  function showOfflineBanner() {
+    if ($('onlineDemoBanner')) return;
+    var proto = (typeof location !== 'undefined' && location.protocol) || '';
+    var head = proto === 'file:' ? '离线打开模式' : '在线演示版';
+    var bar = el('div', 'offline-banner', '');
+    bar.id = 'onlineDemoBanner';
+    var txt = el('div', 'ob-text', '');
+    txt.appendChild(el('strong', '', head + '：'));
+    txt.appendChild(document.createTextNode('界面、角色维度引导、提示词拼装与导出可正常使用；提示词库检索会降级为离线索引（仅初筛、无原文），项目存档、后台任务需要在本机运行 '));
+    txt.appendChild(el('code', '', START_CMD));
+    txt.appendChild(document.createTextNode(' 后从 ' + SERVE_URL + ' 打开。'));
+    bar.appendChild(txt);
+    var x = el('button', 'btn sm ghost', '知道了');
+    x.type = 'button';
+    x.addEventListener('click', function () {
+      try { document.body.classList.remove('no-backend'); } catch (e) { }
+      if (bar.parentNode) bar.parentNode.removeChild(bar);
+    });
+    bar.appendChild(x);
+    try { document.body.insertBefore(bar, document.body.firstChild); } catch (e) { return; }
+    /* 置灰依赖后端的入口（存档面板等），避免点了才报错 */
+    try { document.body.classList.add('no-backend'); } catch (e) { }
+  }
+
   /* ---------------- 任务提交与轮询 ---------------- */
   function splitMessages(messages) {
     var instructions = [], input = [];
@@ -406,6 +452,10 @@
     /* 首次挂载：先写一次缓存基线（避免刚打开就关页时什么都没存），再提示状态并恢复后台任务 */
     flushLocal();
     scheduleSave();
+    /* 降级探测：静默、3 秒超时、不 await，失败即挂横幅并置灰后端入口 */
+    quickProbe().then(function (ok) {
+      if (!ok) { backendOk = false; showOfflineBanner(); }
+    }).catch(function () { });
     probe().then(function (ok) {
       if (ok) saveStateHint('自动保存已开启 · 本机服务已连接（输入即存盘）');
       else saveStateHint('本地缓存自动保存已开启 · ' + environmentHint(), true);

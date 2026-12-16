@@ -19,5 +19,9 @@ desktop.ini
 .vscode/
 .idea/
 
-# 如不想让提示词库二进制进入仓库，取消下一行注释
+# 本地全量提示词库（907 条第三方正文，仅本机使用，绝不入库）
+# 公开仓库只带 31 条白名单版 prompts.sqlite3
+提示词数据库/prompts.full.sqlite3
+
+# 如需连公开白名单版也不入库，取消下一行注释
 # 提示词数据库/prompts.sqlite3

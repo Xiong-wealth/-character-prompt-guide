@@ -21,6 +21,10 @@ SKILL = PROJECT / 'Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 �
 # 已入库记录的稳定来源标识：知识库可按功能重排物理目录，但不得改变既有记录哈希与快照身份。
 SEEDANCE_SOURCE_LABEL = 'Flova-Skill-知识库/02-Skill正文/skills/03-Seedance 2.5 提示词助手.md'
 DEFAULT_DB = ROOT / 'prompts.sqlite3'
+# 本地全量库（907 条，不入公开仓库）优先；仓库内只带 31 条白名单版 prompts.sqlite3。
+_FULL_DB = ROOT / 'prompts.full.sqlite3'
+if _FULL_DB.exists():
+    DEFAULT_DB = _FULL_DB
 CATALOG_URLS = (
     'https://liyichao0215-pixel.github.io/minimax-h3-prompts/data/catalog.json',
     'https://raw.githubusercontent.com/liyichao0215-pixel/minimax-h3-prompts/main/dist/data/catalog.json',

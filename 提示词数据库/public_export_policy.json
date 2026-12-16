@@ -2,7 +2,7 @@
   "schema_version": 1,
   "selection": "explicit-reviewed-allowlist",
   "review_scope": "仅核对下列完整文字为普通产品、日常创作示例或模板；未对未列入白名单的第三方条目作安全背书。未知字段、媒体 URL、宿主机绝对路径不导出。",
-  "rights": "内容安全核对不是版权授权；第三方许可未知，不宣称可商用或可公开再分发。当前产物仅写入本地，未发布到网络。",
+  "rights": "内容安全核对不是版权授权；第三方许可未知，不宣称可商用或可公开再分发。公开仓库与 GitHub Pages 只发布本白名单内的 31 条正文（每条均保留 source_url 出处），以及全量 907 条的检索元数据（标题、描述、出处链接、字符数，不含正文）；全量正文库 prompts.full.sqlite3 仅保留在本地，不入公开仓库。",
   "reviewed_minimax_record_hashes": {
     "minimax-h3:luxury-wireless-headphones-product-showcase-291312": "80c179e7addfe1d48d9a69ba3cbab4f3c6163ad6a057433981dc0d707424e528",
     "minimax-h3:luxury-perfume-commercial": "d4f83309dd3106835c807b8282f0a42d75b79b398df1797983a9fe2f128d736b"

@@ -60,6 +60,23 @@ BRIDGE_CSS = """
 .task-banner.ok{background:var(--ok-soft);border-color:#bfe6d1}
 .task-banner.warn{background:var(--warn-soft);border-color:#f4cdc8}
 .tb-text{flex:1;line-height:1.6}
+/* 在线演示降级横幅：本机服务不可用时固定在顶部 */
+.offline-banner{position:sticky;top:0;z-index:60;display:flex;align-items:flex-start;gap:10px;
+  background:var(--accent-soft);border-bottom:1px solid #cfdcff;padding:9px 16px;
+  font-size:11.5px;line-height:1.65;color:var(--ink2)}
+.offline-banner .ob-text{flex:1;min-width:0}
+.offline-banner code{background:rgba(0,0,0,.06);border-radius:4px;padding:1px 5px;font-size:11px;
+  word-break:break-all}
+.offline-banner .btn{flex:none}
+/* 依赖本机服务的入口：置灰 + 角标，避免点了才报错 */
+body.no-backend .ws-panel{opacity:.55;position:relative}
+body.no-backend .ws-panel::after{content:'需本地服务';position:absolute;top:8px;right:12px;
+  font-size:10px;color:#8a6d00;background:#fff4cc;border-radius:4px;padding:1px 6px}
+body.no-backend .ws-panel button{pointer-events:none;opacity:.6}
+@media (max-width:520px){
+  .offline-banner{font-size:11px;padding:8px 12px;gap:6px}
+  .offline-banner code{font-size:10px}
+}
 """
 
 ENGINE_START = "var API_PRESETS=["

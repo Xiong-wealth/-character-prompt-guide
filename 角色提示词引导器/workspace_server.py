@@ -55,6 +55,10 @@ WB_DEPTH_MAX = 40
 
 # 只读提示词库：固定库文件；查询参数绝不映射到任意路径，也不开放任意 CORS。
 LIBRARY_DB = HERE.parent / "提示词数据库" / "prompts.sqlite3"
+# 本地全量库（907 条，不入公开仓库）优先；仓库内只带 31 条白名单版 prompts.sqlite3，供公开演示。
+_FULL_DB = HERE.parent / "提示词数据库" / "prompts.full.sqlite3"
+if _FULL_DB.exists():
+    LIBRARY_DB = _FULL_DB
 LIBRARY_MODELS = ("", "minimax-h3", "seedance-2.5")
 LIBRARY_ROUTES = frozenset(("/api/library/search", "/api/library/show"))
 QUERY_MAX = 64
